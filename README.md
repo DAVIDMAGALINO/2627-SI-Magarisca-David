@@ -1,33 +1,87 @@
 # 2627-SI-Magarisca-David — Seguridad Informática (`UEA-L-UFPTI-015`)
 
-Repositorio base para desarrollar la **Guía de Prácticas #01** de la asignatura **Seguridad Informática (`UEA-L-UFPTI-015`)** de la **Universidad Estatal Amazónica (UEA)** bajo una metodología incremental a lo largo del semestre.
+Repositorio base para desarrollar la **Guía de Prácticas #01** de la asignatura **Seguridad Informática (`UEA-L-UFPTI-015`)** de la **Universidad Estatal Amazónica (UEA)** mediante cuatro entregas parciales e incrementales.
 
 ## Estado del proyecto
 
-* **Fase actual:** Preparación de entorno base y análisis inicial de la guía (Paso 2).
-* **Actividades técnicas:** Aún no ejecutadas. En esta etapa inicial no se resuelven las prácticas ni se genera contenido técnico; primero se prepara la estructura base, la documentación de avance y la memoria persistente del proyecto.
-* **Empresa / Organización del caso de estudio:** **Aún no definida.** Pendiente elegir la organización real o ficticia (clínica, cooperativa, empresa comercial, institución educativa, entidad pública, PYME tecnológica, etc.) antes de iniciar el desarrollo técnico de la Entrega 01.
-* **Modalidad:** Individual o grupal (máximo 3 personas).
-* **Guía oficial de prácticas:** Guardada en `guia/` (`guia_practica_UEA-L-UFPTI-015_1_Seguridad Informática.pdf`).
+- **Fase actual:** Preparación del entorno base y análisis inicial de la guía.
+- **Actividades técnicas:** Aún no ejecutadas. Esta etapa solo prepara la estructura, documentación y memoria persistente.
+- **Organización del caso de estudio:** Aún no definida. Puede ser real o ficticia y debe elegirse antes de iniciar la Entrega 01.
+- **Modalidad:** Individual o grupal, con máximo 3 personas.
+- **Guía oficial:** [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](guia/Guia_Practicas_01_Seguridad_Informatica.pdf).
+- **Documento de configuración:** [`guia/INSTRUCCIONES_BASE_ESTUDIANTES.md`](guia/INSTRUCCIONES_BASE_ESTUDIANTES.md).
 
-## Hoja de ruta (Pasos 1 a 5)
+## Ficha de la práctica
 
-* **Paso 1 — Crear y clonar repositorio:** Repositorio `DAVIDMAGALINO/2627-SI-Magarisca-David` creado en GitHub, clonado localmente en `C:\2627-SI-Magarisca-David` y abierto en el editor.
-* **Paso 2 — Analizar la guía sin ejecutar aún la tarea:** PDF ubicado en `guia/` y análisis inicial + hoja de ruta registrados en este `README.md`, indicando que la empresa aún no está definida.
-* **Paso 3 — Estructura de 4 entregas parciales e incrementales:** Creación de carpetas en `entregas/` (`documento/`, `presentacion/`, `guion-video/` y `evidencias/` por entrega, con `.gitkeep` y `README.md` en cada etapa).
-* **Paso 4 — Guardar el primer avance en GitHub:** `commit` y `push` de la estructura inicial a la rama `main`.
-* **Paso 5 — Memoria persistente con Graphify:** Instalación e inicialización de `graphify` (`graphify-out/`, reglas, hooks y `.gitignore`).
+- **Unidad:** Unidad N.º 4, Seguridad en Redes LAN e Inalámbricas.
+- **Título:** Diseño, análisis y evaluación de un esquema integral de seguridad informática para sistemas web, bases de datos y redes LAN e inalámbricas.
+- **Duración:** 32 horas.
+- **Periodo:** semanas 1 a 15 para el desarrollo; semana 16 para informe y video.
+- **Producto final:** informe en formato UEA, exposición o video de 10 a 15 minutos y anexos técnicos.
 
-## Bloques y entregas incrementales
+## Objetivo
 
-1. **Entrega 01 — Fundamentos y riesgos:** Secciones 1, 2 y 3.
-2. **Entrega 02 — Seguridad web:** Acumulado + Sección 4 (OWASP / Web).
-3. **Entrega 03 — Seguridad en bases de datos:** Acumulado + Sección 5 (SGBD / SQLi).
-4. **Entrega 04 — Redes y propuesta final:** Acumulado + Secciones 6, 7, 8 y 9 (Redes LAN/Wi-Fi + propuesta final).
+Desarrollar una práctica integral que permita caracterizar activos, amenazas y vulnerabilidades; aplicar principios de seguridad en aplicaciones web; evaluar riesgos en bases de datos; diseñar controles LAN e inalámbricos; y presentar una propuesta integral en entornos propios, simulados o autorizados.
 
-## Checklist pendiente de completar con el PDF oficial
+## Restricciones éticas y legales
 
-* [x] Guardar el PDF de la guía en `guia/`.
-* [x] Dejar constancia en `README.md` de que la empresa aún no está definida y de que aún no se ejecutan las prácticas.
-* [ ] Completar en este `README.md` las restricciones éticas/legales, el detalle de las 9 secciones y las herramientas recomendadas según el contenido del PDF oficial.
-* [ ] Definir la empresa u organización del caso de estudio para comenzar la Entrega 01.
+- No realizar escaneos, pruebas, accesos o intervenciones sobre sistemas reales sin autorización expresa.
+- Limitar OWASP ZAP, Burp Suite, laboratorios web y herramientas equivalentes a entornos propios o académicamente autorizados.
+- No utilizar datos reales sensibles innecesarios; preferir organizaciones ficticias y datos de prueba.
+- Documentar alcance, autorización y entorno de ejecución en las evidencias.
+- Respetar confidencialidad, integridad, trazabilidad y responsabilidad profesional.
+
+## Actividades y entregas
+
+### Entrega 01: Fundamentos y riesgos
+
+1. **Caracterización del entorno y activos:** organización, usuarios, departamentos, servicios, sistemas, conectividad y necesidades de protección. Inventario y clasificación de activos según confidencialidad, integridad y disponibilidad.
+2. **Fundamentos, modelos y estándares:** CIA, autenticación, autorización, trazabilidad, no repudio y continuidad; relación con ISO/IEC 27001, ISO/IEC 27002, NIST, buenas prácticas y políticas internas.
+3. **Gestión de riesgos:** amenazas internas y externas, perfiles de atacantes, matriz de probabilidad e impacto y priorización de tratamientos.
+
+### Entrega 02: Seguridad web
+
+4. **Seguridad web:** arquitectura cliente-servidor, superficie de ataque, OWASP, autenticación, sesiones, roles, API, HTTPS, controles de desarrollo seguro y revisión básica con ZAP, Burp Community o listas manuales en laboratorio controlado.
+
+### Entrega 03: Seguridad en bases de datos
+
+5. **Bases de datos:** activos y riesgos, roles y privilegios, mínimo privilegio, revocación, contraseñas, respaldos, restauración, auditoría, prevención de inyección SQL, cifrado, hardening y separación de ambientes.
+
+### Entrega 04: Redes y propuesta final
+
+6. **Redes LAN e inalámbricas:** topología simulada, VLAN, ACL, firewall, punto de acceso, WPA2/WPA3, segmentación de invitados y comparación de configuraciones.
+7. **Tráfico y monitoreo:** análisis básico de ARP, ICMP, DNS, HTTP, HTTPS/TLS, DHCP y autenticación con Wireshark o simuladores; interpretación y evidencias de logs.
+8. **Propuesta integral:** activos, riesgos, controles físicos y lógicos, web, bases de datos, LAN, Wi-Fi, políticas, monitoreo, respaldo, recuperación y respuesta ante incidentes.
+9. **Presentación final:** informe UEA, video de 10 a 15 minutos, diagramas, matrices, capturas, evidencias de simulación y anexos.
+
+## Herramientas recomendadas
+
+- Diagramación: Draw.io, Lucidchart, Visio, PowerPoint o Canva.
+- Redes: Cisco Packet Tracer, GNS3, EVE-NG o equivalente.
+- Análisis: Wireshark, Wazuh y registros del sistema.
+- Seguridad web: OWASP ZAP, Burp Suite Community, navegador o revisión manual.
+- Laboratorios web: OWASP Juice Shop, DVWA, WebGoat u otro entorno autorizado.
+- Bases de datos: MySQL, PostgreSQL, MariaDB, SQLite o phpMyAdmin.
+- Sistemas de práctica: Kali Linux u equivalente, siempre en entorno controlado.
+
+## Hoja de ruta
+
+- [x] Crear y clonar el repositorio base.
+- [x] Guardar y analizar el PDF oficial.
+- [ ] Definir la organización real o ficticia.
+- [ ] Completar la Entrega 01: secciones 1, 2 y 3.
+- [ ] Completar la Entrega 02: sección 4.
+- [ ] Completar la Entrega 03: sección 5.
+- [ ] Completar la Entrega 04: secciones 6 a 9.
+- [ ] Configurar Graphify y el grafo inicial.
+
+## Formato incremental
+
+Cada entrega acumulará el trabajo anterior y tendrá:
+
+- `documento/`: informe de avance en formato UEA.
+- `presentacion/`: diapositivas de apoyo.
+- `guion-video/`: guion cronometrado.
+- `evidencias/`: diagramas, matrices, scripts y capturas.
+
+No se deben crear escenarios técnicos ni seleccionar herramientas específicas hasta que la organización del caso de estudio esté definida.
