@@ -1,0 +1,19 @@
+codigo,activo,tipo,confidencialidad,integridad,disponibilidad,propietario,ubicacion
+A01,Historia clínica,Información,Alta,Alta,Alta,Dirección médica,Base de datos central
+A02,Identificación de pacientes,Información,Alta,Alta,Media,Admisión,Sistema web y base de datos
+A03,Citas médicas,Información,Media,Alta,Media,Admisión y especialidades,Sistema web
+A04,Resultados de laboratorio,Información,Alta,Alta,Alta,Laboratorio,Sistema clínico
+A05,Credenciales de usuarios,Acceso,Alta,Alta,Alta,Soporte TI,Sistemas de autenticación
+A06,Aplicación web,Aplicación,Media,Alta,Alta,Dirección tecnológica,Servidor de aplicaciones
+A07,Servidor de aplicaciones,Servidor,Media,Alta,Alta,Soporte TI,Centro técnico interno
+A08,Base de datos central,Datos,Alta,Alta,Alta,Soporte TI,Centro técnico interno
+A09,Equipos de cómputo,Hardware,Media,Alta,Media,Áreas usuarias,Instalaciones internas
+A10,Dispositivos móviles,Hardware,Alta,Alta,Media,Usuarios autorizados,Instalaciones o traslado autorizado
+A11,Red LAN,Infraestructura,Media,Alta,Alta,Soporte TI,Instalaciones internas
+A12,Red Wi-Fi,Infraestructura,Media,Alta,Media,Soporte TI,Instalaciones internas
+A13,Punto de acceso,Red,Media,Alta,Media,Soporte TI,Áreas internas
+A14,Firewall o router,Seguridad de red,Media,Alta,Alta,Soporte TI,Entrada de red
+A15,Copias de seguridad,Respaldo,Alta,Alta,Alta,Soporte TI,Medio protegido
+A16,Registro de eventos,Información,Alta,Alta,Media,Administración y TI,Sistema centralizado o local
+A17,Credenciales administrativas,Acceso,Alta,Alta,Alta,Dirección y soporte TI,Gestor de accesos
+A18,Datos de farmacia,Información,Alta,Alta,Alta,Farmacia,Sistema administrativo

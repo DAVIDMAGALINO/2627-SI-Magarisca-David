@@ -1,0 +1,92 @@
+# Diagrama general del entorno tecnológico
+
+## Fuente editable
+
+```mermaid
+flowchart LR
+    P[Pacientes externos]
+
+    subgraph RED_EXTERNA[Acceso externo]
+        I[Internet]
+    end
+
+    subgraph SEDE[Clínica Integral Amazónica del Sur]
+        R[Router / firewall]
+
+        subgraph LAN[Red LAN corporativa]
+            ADM[Admisión y recepción]
+            MED[Medicina y especialidades]
+            ENF[Enfermería]
+            LAB[Laboratorio clínico]
+            FAR[Farmacia]
+            ADMFIN[Administración]
+            TI[Soporte TI]
+            AUTH[Autenticación centralizada]
+            APP[Servidor de aplicaciones]
+            DB[(Base de datos central)]
+            LOGS[Registro de eventos]
+        end
+
+        subgraph WIFI[Red Wi-Fi institucional]
+            AP[Punto de acceso]
+            MOB[Dispositivos móviles autorizados]
+        end
+
+        subgraph INV[Red de invitados]
+            GI[Dispositivos de pacientes]
+        end
+
+        SEC[Área técnica controlada]
+        BK[(Copias de seguridad protegidas)]
+    end
+
+    P --> I
+    I --> R
+    R --> APP
+    R --> LAN
+    R --> WIFI
+    R --> INV
+
+    ADM --> LAN
+    MED --> LAN
+    ENF --> LAN
+    LAB --> LAN
+    FAR --> LAN
+    ADMFIN --> LAN
+    TI --> LAN
+
+    LAN --> APP
+    WIFI --> AP
+    AP --> MOB
+    MOB --> AUTH
+    APP --> AUTH
+    APP --> DB
+    DB --> BK
+    APP --> LOGS
+    DB --> LOGS
+    AUTH --> LOGS
+
+    AP --> LAN
+    SEC --> DB
+    SEC --> BK
+
+    I -. acceso restringido .-> R
+```
+
+## Especificación del diagrama
+
+- Pacientes externos acceden mediante el sistema web a través de Internet.
+- El router o firewall controla el acceso externo y separa los segmentos.
+- La red LAN agrupa áreas internas y estaciones de trabajo.
+- La red Wi-Fi institucional corresponde únicamente a dispositivos autorizados.
+- La red de invitados permanece separada de los sistemas clínicos.
+- El servidor de aplicaciones procesa el sistema de citas y gestión clínica.
+- La base de datos central contiene información clínica, de usuarios y administrativa.
+- El sistema de autenticación valida cuentas individuales y controla permisos.
+- El registro de eventos recibe logs de acceso y operaciones relevantes.
+- El área técnica concentra infraestructura crítica y controles físicos.
+- Las copias de seguridad están protegidas y separadas del flujo operativo habitual.
+
+## Uso previsto
+
+El archivo puede visualizarse en editores que admitan Mermaid y exportarse a PNG o SVG por el estudiante. No representa una captura ejecutada ni una topología validada con herramientas de simulación.
