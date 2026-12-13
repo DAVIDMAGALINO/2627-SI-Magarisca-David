@@ -1,24 +1,26 @@
-# Graphify - Reporte inicial
+# Graph Report - 2627-SI-Magarisca-David  (2026-12-13)
 
-## Estado
+## Corpus Check
+- 1 files · ~1,536 words
+- Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 18 file(s) not represented in the graph (top: (none) 18)
 
-Graphify 0.9.129 quedó instalado y configurado en el workspace. Los hooks de Git y la integración para Antigravity están activos.
+## Summary
+- 0 nodes · 0 edges · 0 communities
+- Extraction: 0% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- Token cost: 0 input · 0 output
 
-El grafo inicial contiene la estructura base pero aún no tiene nodos semánticos: la extracción documental requiere una clave API para el backend LLM. No se agregó una clave simulada ni contenido técnico inventado.
+## Graph Freshness
+- Built from commit: `9b5efa15`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
-## Archivos principales
+## God Nodes (most connected - your core abstractions)
 
-- `graph.json`: grafo base local.
-- `graph.html`: visualización exportada.
-- `wiki/index.md`: índice inicial de la wiki.
+## Surprising Connections (you probably didn't know these)
+- None detected - all connections are within the same source files.
 
-## Contenido del proyecto
+## Communities (0 total, 0 thin omitted)
 
-- README principal con análisis de la guía.
-- PDF oficial guardado en `guia/`.
-- Instrucciones base guardadas en `guia/INSTRUCCIONES_BASE_ESTUDIANTES.md`.
-- Cuatro entregas incrementales con documento, presentación, guion de video y evidencias.
-
-## Próxima actualización
-
-Configurar una clave compatible con Graphify y ejecutar `graphify extract . --no-cluster` o el flujo `/graphify` para completar la extracción semántica.
+## Suggested Questions
+_Not enough signal to generate questions. This usually means the corpus has no AMBIGUOUS edges, no bridge nodes, no INFERRED relationships, and all communities are tightly cohesive. Add more files or run with --mode deep to extract richer edges._
