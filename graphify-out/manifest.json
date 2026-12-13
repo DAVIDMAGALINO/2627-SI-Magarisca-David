@@ -7,9 +7,9 @@
     "ast_empty": true
   },
   "README.md": {
-    "mtime": 1797190207.4839437,
-    "seen": 1797191660.1449196,
-    "ast_hash": "97e646758b728c06c6a50a91bd4ff712",
+    "mtime": 1797194093.0845075,
+    "seen": 1797196262.7076175,
+    "ast_hash": "bdaad525aac7e8af5401fd0f671e099c",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -55,15 +55,15 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.md": {
-    "mtime": 1797193269.5770884,
-    "seen": 1797193476.6500938,
-    "ast_hash": "dd9b19b3b791f46b93de9c5f1eaf3955",
+    "mtime": 1797195808.5749233,
+    "seen": 1797196262.7076266,
+    "ast_hash": "9c6a2dede23cb0f6b694c0e952f42125",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.md": {
-    "mtime": 1797193305.155858,
-    "seen": 1797193476.6500957,
-    "ast_hash": "35c8558e043586c7243d9685d942d850",
+    "mtime": 1797194059.2243214,
+    "seen": 1797196262.7076302,
+    "ast_hash": "514c0a5469ce3dee68d170dc1f485359",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/tabla-activo-amenaza-vulnerabilidad-control.md": {
@@ -82,6 +82,30 @@
     "mtime": 1797193305.155858,
     "seen": 1797193476.6501002,
     "ast_hash": "25ce89f11c4e1f806f9de131c983dd89",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/TABLAS_RESUMEN_ENTREGA_01.md": {
+    "mtime": 1797194612.135224,
+    "seen": 1797196262.7076283,
+    "ast_hash": "0f10477ebb353b4eb8c2cee839ad5d7a",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/PRESENTACION_ENTREGA_01.md": {
+    "mtime": 1797195808.5818086,
+    "seen": 1797196262.707637,
+    "ast_hash": "910cbbba99856a6792b55ca55d8d3fcc",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.png": {
+    "mtime": 1797194072.0390525,
+    "seen": 1797196262.707647,
+    "ast_hash": "77e107af7b90c1f7b945cd21661764ee",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.svg": {
+    "mtime": 1797194068.9925084,
+    "seen": 1797196262.7076485,
+    "ast_hash": "466efaf665a5bb19a141fd3391852fd8",
     "semantic_hash": ""
   }
 }
