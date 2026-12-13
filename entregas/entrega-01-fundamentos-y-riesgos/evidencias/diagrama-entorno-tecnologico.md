@@ -89,4 +89,6 @@ flowchart LR
 
 ## Uso previsto
 
-El archivo puede visualizarse en editores que admitan Mermaid y exportarse a PNG o SVG por el estudiante. No representa una captura ejecutada ni una topología validada con herramientas de simulación.
+Se proporcionan una fuente Mermaid, un archivo SVG y un archivo PNG exportable. El diagrama se puede usar en el informe y la presentación sin depender de que el lector admita bloques Mermaid.
+
+No representa una captura ejecutada ni una topología validada con herramientas de simulación.

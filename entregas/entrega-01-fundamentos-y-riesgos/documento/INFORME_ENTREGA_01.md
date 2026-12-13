@@ -85,7 +85,7 @@ La escala usada es Alta, Media y Baja. Alta significa que la pérdida o alteraci
 
 El diagrama general debe representar usuarios internos, pacientes externos, áreas principales, red LAN, red Wi-Fi, punto de acceso, firewall, router o enlace de Internet, servidor de aplicaciones, base de datos central, sistema de autenticación, servicios web y copias de seguridad. También deben señalarse las zonas o segmentos propuestos y los controles básicos que protegen el acceso.
 
-El diagrama fuente editable se incluye en `evidencias/diagrama-entorno-tecnologico.md` y puede exportarse a formato PNG o SVG mediante un editor compatible con Mermaid.
+El diagrama fuente editable se incluye en `evidencias/diagrama-entorno-tecnologico.md`. También se ofrecen exportaciones PNG y SVG listas para insertar en el informe y la presentación.
 
 El diagrama debe cumplir las siguientes especificaciones:
 
@@ -199,7 +199,7 @@ Las políticas deben incluir responsables, alcance, sanciones proporcionales, re
 - Privilegios excesivos que amplían el impacto de un error o un uso indebido.
 - Usuario interno malintencionado que consulta o modifica información fuera de su función.
 - Configuración insegura realizada por falta de revisión técnica.
-- Perdida o robo de equipos con sesiones abiertas.
+- Pérdida o robo de equipos con sesiones abiertas.
 - Incumplimiento de políticas de uso y custodia.
 
 ### Amenazas externas

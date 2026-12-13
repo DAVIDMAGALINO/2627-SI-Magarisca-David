@@ -6,7 +6,7 @@ Repositorio base para desarrollar la **Guía de Prácticas #01** de la asignatur
 
 - **Fase actual:** Preparación del entorno base y análisis inicial de la guía.
 - **Actividades técnicas:** Aún no ejecutadas. Esta etapa solo prepara la estructura, documentación y memoria persistente.
-- **Organización del caso de estudio:** Aún no definida. Puede ser real o ficticia y debe elegirse antes de iniciar la Entrega 01.
+- **Organización del caso de estudio:** Clínica Integral Amazónica del Sur, organización ficticia definida para desarrollar la Entrega 01.
 - **Modalidad:** Individual o grupal, con máximo 3 personas.
 - **Guía oficial:** [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](guia/Guia_Practicas_01_Seguridad_Informatica.pdf).
 - **Documento de configuración:** [`guia/INSTRUCCIONES_BASE_ESTUDIANTES.md`](guia/INSTRUCCIONES_BASE_ESTUDIANTES.md).
@@ -68,8 +68,8 @@ Desarrollar una práctica integral que permita caracterizar activos, amenazas y 
 
 - [x] Crear y clonar el repositorio base.
 - [x] Guardar y analizar el PDF oficial.
-- [ ] Definir la organización real o ficticia.
-- [ ] Completar la Entrega 01: secciones 1, 2 y 3.
+- [x] Definir la organización real o ficticia.
+- [x] Completar la Entrega 01: secciones 1, 2 y 3.
 - [ ] Completar la Entrega 02: sección 4.
 - [ ] Completar la Entrega 03: sección 5.
 - [ ] Completar la Entrega 04: secciones 6 a 9.

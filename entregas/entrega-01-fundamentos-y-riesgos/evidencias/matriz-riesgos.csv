@@ -1,13 +1,13 @@
 id,activo_efectado,amenaza,vulnerabilidad,probabilidad,impacto,nivel,tratamiento_recomendado,tipo_tratamiento
-R01,Historia clínica,Acceso no autorizado,Permisos excesivos,Media,Alta,Alto,Mínimo privilegio autenticación reforzada y auditoría,Preventivo y monitoreo
-R02,Base de datos central,Pérdida o cifrado por ransomware,Copias insuficientes o no probadas,Media,Alta,Alto,Respaldo protegido separación lógica y pruebas de restauración,Preventivo y correctivo
-R03,Credenciales administrativas,Phishing,Ausencia de autenticación reforzada,Alta,Alta,Alto,Capacitación autenticación reforzada y alertas,Preventivo y monitoreo
-R04,Red interna,Propagación de malware,Falta de segmentación,Media,Alta,Alto,VLAN filtrado protección de endpoints y monitoreo,Preventivo y monitoreo
-R05,Aplicación web,Ataque mediante formularios o API,Validación insuficiente,Media,Alta,Alto,Validación de entradas y controles de desarrollo seguro,Preventivo
-R06,Resultados de laboratorio,Modificación de registros,Falta de trazabilidad o integridad,Baja,Alta,Medio,Auditoría de cambios y revisión por roles,Preventivo y monitoreo
-R07,Red Wi-Fi,Acceso no autorizado,WPA débil o clave compartida,Media,Media,Medio,WPA2 o WPA3 aislamiento de invitados y revisión periódica,Preventivo
-R08,Equipos de cómputo,Malware,Sistemas sin actualizar,Alta,Media,Alto,Parches protección de endpoints y control de aplicaciones,Preventivo y correctivo
-R09,Copias de seguridad,Borrado por usuario o malware,Acceso de cuentas administrativas,Media,Alta,Alto,Acceso restringido cifrado y separación de respaldos,Preventivo y correctivo
-R10,Servicios críticos,Interrupción de Internet o electricidad,Dependencias no documentadas,Media,Media,Medio,Procedimientos de continuidad y alternativas operativas,Preventivo y correctivo
-R11,Área técnica,Acceso físico no autorizado,Control de ingreso débil,Baja,Alta,Medio,Registro de acceso llaves controladas y supervisión,Preventivo y monitoreo
-R12,Equipos móviles,Robo o pérdida,Falta de bloqueo o cifrado,Baja,Media,Bajo,Bloqueo automático cifrado y borrado administrativo,Preventivo
+R01,"Historia clínica","Acceso no autorizado","Permisos excesivos","Media","Alta","Alto","Mínimo privilegio, autenticación reforzada y auditoría","Preventivo y monitoreo"
+R02,"Base de datos central","Pérdida o cifrado por ransomware","Copias insuficientes o no probadas","Media","Alta","Alto","Respaldo protegido, separación lógica y pruebas de restauración","Preventivo y correctivo"
+R03,"Credenciales administrativas","Phishing","Ausencia de autenticación reforzada","Alta","Alta","Alto","Capacitación, autenticación reforzada y alertas","Preventivo y monitoreo"
+R04,"Red interna","Propagación de malware","Falta de segmentación","Media","Alta","Alto","VLAN, filtrado, protección de endpoints y monitoreo","Preventivo y monitoreo"
+R05,"Aplicación web","Ataque mediante formularios o API","Validación insuficiente","Media","Alta","Alto","Validación de entradas y controles de desarrollo seguro","Preventivo"
+R06,"Resultados de laboratorio","Modificación de registros","Falta de trazabilidad o integridad","Baja","Alta","Medio","Auditoría de cambios y revisión por roles","Preventivo y monitoreo"
+R07,"Red Wi-Fi","Acceso no autorizado","WPA débil o clave compartida","Media","Media","Medio","WPA2 o WPA3, aislamiento de invitados y revisión periódica","Preventivo"
+R08,"Equipos de cómputo","Malware","Sistemas sin actualizar","Alta","Media","Alto","Parches, protección de endpoints y control de aplicaciones","Preventivo y correctivo"
+R09,"Copias de seguridad","Borrado por usuario o malware","Acceso de cuentas administrativas","Media","Alta","Alto","Acceso restringido, cifrado y separación de respaldos","Preventivo y correctivo"
+R10,"Servicios críticos","Interrupción de Internet o electricidad","Dependencias no documentadas","Media","Media","Medio","Procedimientos de continuidad y alternativas operativas","Preventivo y correctivo"
+R11,"Área técnica","Acceso físico no autorizado","Control de ingreso débil","Baja","Alta","Medio","Registro de acceso, llaves controladas y supervisión","Preventivo y monitoreo"
+R12,"Equipos móviles","Robo o pérdida","Falta de bloqueo o cifrado","Baja","Media","Bajo","Bloqueo automático, cifrado y borrado administrativo","Preventivo"
