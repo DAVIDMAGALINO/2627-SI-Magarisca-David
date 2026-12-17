@@ -33,8 +33,9 @@ style: |
 
 **Entrega 01 · Secciones 1, 2 y 3**
 
-Clínica Integral Amazónica del Sur  
-Caso académico ficticio · [Nombre del estudiante] · [Fecha]
+Clínica Integral Amazónica del Sur<br>
+<small><strong>Integrantes:</strong> Chango Alarcón David Hipólito · Castro Moreira Katherine Valeria · Magarisca Lino David Fernando<br>
+<strong>Fecha:</strong> 20 de diciembre de 2026</small>
 
 ---
 

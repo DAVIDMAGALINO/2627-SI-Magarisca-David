@@ -4,7 +4,7 @@ La presentación vigente es [DIAPOSITIVAS_AVANCE_01.md](DIAPOSITIVAS_AVANCE_01.m
 
 ## Antes de presentar
 
-- Sustituye `[Nombre del estudiante]` y `[Fecha]` en la portada.
+- La portada ya incluye los integrantes y la fecha indicados en el formato institucional.
 - Practica con el guion y confirma una duración de 5 a 7 minutos.
 - Revisa que la matriz y el texto sean legibles al compartir pantalla.
 - Revisa el informe final y verifica sus referencias antes de entregar.
