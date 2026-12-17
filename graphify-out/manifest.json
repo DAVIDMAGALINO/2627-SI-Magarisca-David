@@ -19,9 +19,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797538765.265705,
-    "seen": 1797539479.79114,
-    "ast_hash": "5744089a17a62f93a75f016107eca0b8",
+    "mtime": 1797541341.186656,
+    "seen": 1797541696.493775,
+    "ast_hash": "fa1c5b7e4498ce53d89b46b8cf3b03be",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -55,9 +55,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.md": {
-    "mtime": 1797538765.287395,
-    "seen": 1797539479.7911446,
-    "ast_hash": "711db392509a0fa9dd27f4885f5df6df",
+    "mtime": 1797540844.3614516,
+    "seen": 1797541696.4937797,
+    "ast_hash": "75f4eb89db312234e322e27cbb53d9b5",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.md": {
@@ -79,9 +79,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/NOTAS_BASE_PRESENTACION.md": {
-    "mtime": 1797538178.122812,
-    "seen": 1797539479.7911656,
-    "ast_hash": "a6fe55910929e24880956619e05ed35e",
+    "mtime": 1797541343.9334261,
+    "seen": 1797541696.4938009,
+    "ast_hash": "18616b12f80e5743c6c376b0e5ea7b6e",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/TABLAS_RESUMEN_ENTREGA_01.md": {
@@ -178,6 +178,12 @@
     "mtime": 1797537338.4708881,
     "seen": 1797539479.7911823,
     "ast_hash": "033a374ebf7148081278792853d759f1",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.pdf": {
+    "mtime": 1797541326.0956485,
+    "seen": 1797541696.4938135,
+    "ast_hash": "6961613c462a1e2665031e847c2aba87",
     "semantic_hash": ""
   }
 }
