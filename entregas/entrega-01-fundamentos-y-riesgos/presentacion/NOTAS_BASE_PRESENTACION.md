@@ -7,7 +7,7 @@ La presentación vigente es [DIAPOSITIVAS_AVANCE_01.md](DIAPOSITIVAS_AVANCE_01.m
 - Sustituye `[Nombre del estudiante]` y `[Fecha]` en la portada.
 - Practica con el guion y confirma una duración de 5 a 7 minutos.
 - Revisa que la matriz y el texto sean legibles al compartir pantalla.
-- Personaliza el informe antes de entregar y verifica sus referencias.
+- Revisa el informe final y verifica sus referencias antes de entregar.
 
 ## Criterios de contenido
 
@@ -18,7 +18,7 @@ La presentación vigente es [DIAPOSITIVAS_AVANCE_01.md](DIAPOSITIVAS_AVANCE_01.m
 
 ## Material relacionado
 
-- [Informe PDF](../documento/INFORME_AVANCE_01.pdf) y [fuente Markdown](../documento/INFORME_AVANCE_01.md).
+- [Informe PDF adaptado](../documento/INFORME_ENTREGA_01.pdf) y [fuente Markdown](../documento/INFORME_ENTREGA_01.md).
 - [Diagrama conceptual](../evidencias/03_diagrama_general_entorno_inicial.png).
 - [Inventario de activos](../evidencias/inventario-activos.csv).
 - [Matriz de riesgos](../evidencias/matriz-riesgos.csv).

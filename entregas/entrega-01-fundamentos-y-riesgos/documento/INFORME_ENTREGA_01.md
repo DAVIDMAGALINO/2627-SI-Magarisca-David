@@ -1,313 +1,151 @@
-# Borrador anterior — no usar para la entrega
+# UNIVERSIDAD ESTATAL AMAZÓNICA
 
-Este archivo corresponde a una versión previa. La versión vigente, alineada con la guía y con las evidencias actuales, es [INFORME_AVANCE_01.md](INFORME_AVANCE_01.md); consulta también su PDF. No cites cifras ni controles de este borrador.
+## INFORME DE PRÁCTICAS DEL COMPONENTE PRÁCTICO-EXPERIMENTAL
 
-# Entrega 01: Fundamentos y riesgos
-
-## Asignatura
-
-Seguridad Informática (`UEA-L-UFPTI-015`), Universidad Estatal Amazónica.
-
-## Entidad del caso de estudio
-
-**Clínica Integral Amazónica del Sur**
-
-Organización ficticia dedicada a la atención ambulatoria y a servicios complementarios de diagnóstico. El escenario considera aproximadamente 40 usuarios internos distribuidos en admisión y recepción, medicina general y especialidades, enfermería, laboratorio clínico, farmacia, administración y soporte de tecnologías de la información. Los pacientes pueden consultar información y solicitar citas mediante un sistema web.
-
-La organización utiliza un sistema web de citas y gestión clínica, una base de datos central, una red local, una red inalámbrica segmentada y un enlace a Internet. Los activos descritos son representativos de un entorno académico y no corresponden a una institución real.
-
-# 1. Caracterización del entorno organizacional y activos de información
-
-## 1.1. Selección del entorno organizacional
-
-Se seleccionó una clínica ambulatoria ficticia como entorno organizacional. La atención médica requiere disponibilidad continua de la historia clínica, los resultados de laboratorio y el registro de citas. Asimismo, la organización maneja datos personales y datos sensibles que deben tratarse bajo confidencialidad, integridad y trazabilidad.
-
-El escenario se presenta como una organización pequeña y mediana. Su superficie tecnológica se concentra en una oficina principal, una sala de servidores o un área técnica controlada, estaciones de trabajo, dispositivos móviles autorizados, una red LAN, una red Wi-Fi segmentada y servicios web locales o alojados.
-
-## 1.2. Contexto general de la organización
-
-| Elemento | Descripción |
+| Dato | Información |
 |---|---|
-| Nombre | Clínica Integral Amazónica del Sur |
-| Actividad principal | Atención ambulatoria, especialidades, enfermería, laboratorio clínico y farmacia |
-| Usuarios internos aproximados | 40 usuarios |
-| Áreas | Admisión y recepción, medicina general y especialidades, enfermería, laboratorio clínico, farmacia, administración y soporte TI |
-| Usuarios externos | Pacientes que consultan en línea y solicitan citas |
-| Sistemas principales | Sistema web de citas, gestión clínica, laboratorio, farmacia, correo y administración |
-| Base de datos | Base central de usuarios, citas, información clínica y registros administrativos |
-| Conectividad | Red LAN interna, red Wi-Fi segmentada, red de invitados y acceso a Internet |
-| Necesidades de protección | Confidencialidad de datos personales y clínicos, integridad de historias y resultados, disponibilidad del servicio y continuidad operativa |
+| **Universidad** | Universidad Estatal Amazónica |
+| **Unidad de Organización Curricular** | Profesional |
+| **Campo de Estudio** | Profesionalizante |
+| **Nombre de los estudiantes** | Chango Alarcón David Hipólito; Castro Moreira Katherine Valeria; Magarisca Lino David Fernando |
+| **Asignatura** | Seguridad Informática (`UEA-L-UFPTI-015`) |
+| **Calificación** | ____________________ |
+| **Fecha del informe** | 20 de diciembre de 2026 |
+| **N.º de práctica** | 1 |
+| **Título de la práctica** | Aprendizaje práctico-experimental · Entrega 01 — Fundamentos, entorno organizacional y gestión de riesgos |
 
-Los procesos críticos son la atención clínica, el registro de pacientes, la emisión de citas, la entrega de resultados, la facturación administrativa y la consulta de información por el personal autorizado.
+---
 
-## 1.3. Inventario de activos de información
+## Introducción
 
-| Código | Activo | Descripción | Propietario funcional | Ubicación o entorno |
-|---|---|---|---|---|
-| A01 | Historia clínica | Información personal y clínica de pacientes | Dirección médica | Base de datos central |
-| A02 | Identificación de pacientes | Datos de contacto y documentos de registro | Admisión | Sistema web y base de datos |
-| A03 | Citas médicas | Agenda, disponibilidad y confirmaciones | Admisión y especialidades | Sistema web de citas |
-| A04 | Resultados de laboratorio | Resultados asociados a pruebas clínicas | Laboratorio | Sistema clínico y almacenamiento |
-| A05 | Credenciales de usuarios | Contraseñas, cuentas y tokens de acceso | Soporte TI | Sistemas de autenticación |
-| A06 | Aplicación web | Sistema de citas y gestión clínica | Dirección tecnológica | Servidor de aplicaciones |
-| A07 | Servidor de aplicaciones | Procesa funciones clínicas y administrativas | Soporte TI | Centro técnico interno |
-| A08 | Servidor o motor de base de datos | Almacena la información central | Soporte TI | Centro técnico interno |
-| A09 | Equipos de cómputo | PCs de recepción, consultas y administración | Áreas usuarias | Instalaciones internas |
-| A10 | Dispositivos móviles | Equipos autorizados para funciones administrativas o clínicas | Usuarios autorizados | Instalaciones o traslado autorizado |
-| A11 | Red LAN | Interconecta los equipos internos y los servicios centrales | Soporte TI | Instalaciones internas |
-| A12 | Red Wi-Fi | Conecta usuarios internos y dispositivos autorizados | Soporte TI | Instalaciones internas |
-| A13 | Punto de acceso | Brinda conectividad inalámbrica y aplica políticas | Soporte TI | Áreas clínicas y administrativas |
-| A14 | Firewall o router | Controla el acceso a Internet y las redes internas | Soporte TI | Entrada de red |
-| A15 | Copias de seguridad | Respaldo de bases de datos y configuraciones | Soporte TI | Medio local y externo controlado |
-| A16 | Registro de eventos | Logs de autenticación, aplicación, base de datos y red | Administración y TI | Sistemas centralizados o locales |
-| A17 | Credenciales administrativas | Cuentas con permisos elevados | Dirección y soporte TI | Gestor de accesos y sistemas |
-| A18 | Aplicaciones y datos de farmacia | Inventario, dispensación y movimientos | Farmacia | Sistema administrativo |
+Las organizaciones que brindan atención ambulatoria dependen de información exacta, protegida y accesible para coordinar sus actividades. Un control de acceso inadecuado puede exponer datos sensibles; una modificación no trazable puede reducir la confiabilidad de un resultado; y una interrupción puede retrasar citas y procesos de atención. Por ello, este trabajo relaciona activos, amenazas, debilidades y medidas de tratamiento, en vez de tratar la seguridad como una lista aislada de herramientas.
 
-## 1.4. Clasificación por confidencialidad, integridad y disponibilidad
+El caso **Clínica Integral Amazónica del Sur** es ficticio y se utiliza únicamente con fines académicos. Se diseñó un escenario verosímil y conservador sin usar datos de una institución real, nombres de pacientes, direcciones, RUC ni configuraciones internas. En consecuencia, la información operativa no se presenta como pública o verificada. La metodología de etiquetado y su registro de procedencia se documentan en [05_registro_procedencia_datos.md](../evidencias/05_registro_procedencia_datos.md).
 
-La escala usada es Alta, Media y Baja. Alta significa que la pérdida o alteración produce consecuencias graves para la atención, la privacidad o la continuidad.
+El alcance comprende las secciones 1, 2 y 3 de la Guía de Práctica 1: caracterización del entorno, identificación y clasificación de activos, fundamentos y controles de referencia, y análisis inicial de riesgos. No se realizaron escaneos, pruebas técnicas ni acciones sobre sistemas. Las valoraciones son preliminares y requieren validación; no son mediciones ni evidencia de incidentes reales.
 
-| Activo | Confidencialidad | Integridad | Disponibilidad | Justificación resumida |
-|---|---|---|---|---|
-| Historia clínica | Alta | Alta | Alta | Contiene datos sensibles y su alteración o ausencia afecta diagnósticos y atención |
-| Identificación de pacientes | Alta | Alta | Media | Permite asociar datos con la persona y evitar registros incorrectos |
-| Citas médicas | Media | Alta | Media | Una modificación incorrecta puede afectar la atención y la programación |
-| Resultados de laboratorio | Alta | Alta | Alta | Deben mantenerse privados, exactos y disponibles para el personal autorizado |
-| Credenciales de usuarios | Alta | Alta | Alta | Su compromiso permite accesos no autorizados y altera la trazabilidad |
-| Aplicación web | Media | Alta | Alta | Sus fallos afectan citas, consultas y gestión clínica |
-| Servidor de aplicaciones | Media | Alta | Alta | Un fallo puede detener los servicios principales |
-| Base de datos central | Alta | Alta | Alta | Es el repositorio central de información clínica y administrativa |
-| Equipos de cómputo | Media | Alta | Media | Los datos locales y el acceso a sistemas dependen de ellos |
-| Dispositivos móviles | Alta | Alta | Media | Pueden contener sesiones activas o datos temporales |
-| Red LAN | Media | Alta | Alta | Una interrupción puede aislar áreas completas |
-| Red Wi-Fi | Media | Alta | Media | Debe evitar accesos no autorizados y mantener disponibilidad adecuada |
-| Firewall o router | Media | Alta | Alta | Su configuración determina el acceso externo y la continuidad |
-| Copias de seguridad | Alta | Alta | Alta | Permiten recuperar información ante pérdida o corrupción |
-| Registro de eventos | Alta | Alta | Media | Son esenciales para investigar incidentes y mantener trazabilidad |
+### Objetivos
 
-## 1.5. Diagrama general del entorno tecnológico
+**Objetivo general.** Caracterizar el entorno y los activos de una organización ficticia, aplicar fundamentos y marcos de seguridad, y priorizar riesgos con tratamientos justificables.
 
-El diagrama general debe representar usuarios internos, pacientes externos, áreas principales, red LAN, red Wi-Fi, punto de acceso, firewall, router o enlace de Internet, servidor de aplicaciones, base de datos central, sistema de autenticación, servicios web y copias de seguridad. También deben señalarse las zonas o segmentos propuestos y los controles básicos que protegen el acceso.
+**Objetivos específicos**
 
-El diagrama fuente editable se incluye en `evidencias/diagrama-entorno-tecnologico.md`. También se ofrecen exportaciones PNG y SVG listas para insertar en el informe y la presentación.
+1. Describir procesos, usuarios, sistemas y conectividad del escenario.
+2. Inventariar y clasificar activos por confidencialidad, integridad y disponibilidad.
+3. Relacionar principios y estándares con controles adecuados al caso.
+4. Estimar probabilidad e impacto en una matriz de 5 × 5 y justificar prioridades.
+5. Mantener trazabilidad entre datos generados, fuentes públicas y juicios del analista.
 
-El diagrama debe cumplir las siguientes especificaciones:
+## Desarrollo o procedimiento
 
-- Diferenciar claramente usuarios internos y pacientes externos.
-- Separar la red LAN corporativa, la red Wi-Fi institucional y una red de invitados.
-- Ubicar el firewall y el router antes del acceso a Internet.
-- Representar el servidor de aplicaciones y la base de datos central como activos críticos.
-- Mostrar el flujo lógico hacia el sistema web de citas y gestión clínica.
-- Incluir autenticación centralizada o equivalente y registro de eventos.
-- Representar copias de seguridad y su desconexión o separación lógica adecuada.
-- Utilizar bordes o leyendas para identificar controles físicos y lógicos.
+### Escenario organizacional
 
-No se presenta una topología técnica como evidencia ejecutada, puesto que esta entrega no incluye simulaciones ni pruebas.
+La clínica se modela como un centro ambulatorio con aproximadamente 40 usuarios internos y un pequeño equipo TIC de tres personas. Sus siete áreas funcionales son admisión, medicina, enfermería, laboratorio, farmacia, administración y soporte TIC. Los servicios considerados son solicitud de citas, gestión clínica, consulta de resultados y procesos administrativos.
 
-# 2. Fundamentos, modelos y estándares de seguridad informática
+La arquitectura conceptual incluye una aplicación web, un servidor de aplicaciones, una base de datos central, estaciones de trabajo, dispositivos móviles autorizados, una LAN, Wi-Fi institucional, Wi-Fi de invitados, un firewall/router y correo institucional en la nube. El escenario supone que el servicio de correo se usa para coordinación y no almacena historias clínicas.
 
-## 2.1. Conceptos básicos aplicados al caso
+El inventario contempla controles iniciales hipotéticos: filtrado básico en el perímetro y autenticación mediante usuario y contraseña. No se asumen MFA para cuentas privilegiadas, segmentación formal, aislamiento validado de invitados, respaldo aislado con restauración probada ni revisión central de eventos. Estas brechas son supuestos generados para analizar riesgos, no hallazgos de una auditoría.
 
-| Concepto | Aplicación en la clínica |
-|---|---|
-| Confidencialidad | Limitar el acceso a historias clínicas, resultados y datos personales a usuarios autorizados |
-| Integridad | Evitar modificaciones no autorizadas en citas, registros médicos y resultados |
-| Disponibilidad | Mantener accesibles los servicios críticos durante el horario operativo y ante fallos controlados |
-| Autenticación | Verificar la identidad del personal y de los usuarios que acceden al sistema |
-| Autorización | Otorgar permisos según funciones, como médico, enfermería, laboratorio o administración |
-| Trazabilidad | Registrar acciones relevantes con usuario, fecha, hora y recurso afectado |
-| No repudio | Conservar registros confiables de acciones críticas y evitar que un usuario niegue una operación registrada |
-| Continuidad de servicios | Mantener respaldos, recuperación y procedimientos temporales ante interrupciones |
+### Procedimiento
 
-## 2.2. Modelos y estándares de seguridad
+1. Se delimitó el trabajo a las secciones 1, 2 y 3 de la práctica; no se ejecutaron pruebas técnicas.
+2. Se definió una organización ficticia y se marcó como generado cada dato operativo.
+3. Se identificaron activos, propietarios funcionales y necesidades CID.
+4. Se asignaron valores de confidencialidad, integridad y disponibilidad (CID) de 1 a 3; la suma se utilizó como criticidad inicial.
+5. Se planteó una línea base de controles y brechas, diferenciando supuestos de propuestas.
+6. Se identificaron escenarios de amenaza y vulnerabilidad y se estimaron probabilidad e impacto de 1 a 5.
+7. Se calculó el nivel de riesgo como `NR = P × I`, se ubicaron los escenarios en un mapa de calor y se justificaron tratamientos y horizontes.
+8. Se contrastaron referencias de control con fuentes públicas; la relación entre estándar y medida se presenta como correspondencia orientativa.
 
-### ISO/IEC 27001
+## Resultados
 
-La clínica puede adoptar un Sistema de Gestión de Seguridad de la Información con evaluación del contexto, identificación de interesados, evaluación de riesgos, objetivos, responsables y mejora continua. Los controles se ajustan al alcance seleccionado y a la criticidad de la información clínica.
+### Organización, activos y diagrama
 
-### ISO/IEC 27002
+La clínica depende de la continuidad de citas, consulta clínica, laboratorio, farmacia y administración. Una secuencia ilustrativa muestra las dependencias: solicitud de cita → verificación en admisión → consulta clínica → registro y consulta de resultados. Si los datos se exponen, alteran o dejan de estar disponibles, el impacto puede extenderse desde una cuenta individual hasta varios procesos.
 
-Puede utilizarse como referencia para definir controles de autenticación, control de acceso, gestión de activos, respaldo, continuidad, registro de eventos, seguridad física y criptografía. Los controles deben justificarse según el riesgo y no aplicarse de manera automática sin análisis.
+Se inventariaron **18 activos** que abarcan información sensible, equipos, servidores, bases de datos, aplicaciones web, autenticación, redes LAN/Wi-Fi, dispositivos móviles y un servicio de nube. La clasificación más alta se asignó a historias clínicas, resultados de laboratorio, credenciales privilegiadas, base de datos y copias de seguridad.
 
-### Marco de Ciberseguridad del NIST
+La escala CID es 1 = baja, 2 = media y 3 = alta. El total se interpreta como criticidad inicial: 8–9 = crítico, 6–7 = alto, 4–5 = medio y 3 = bajo. La asignación es un juicio analítico, no una valoración validada por propietarios reales.
 
-La gestión puede organizarse en funciones de Identificar, Proteger, Detectar, Responder y Recuperarse:
+| Activo ilustrativo | C | I | D | Motivo de prioridad |
+|---|:-:|:-:|:-:|---|
+| Historia clínica | 3 | 3 | 3 | Información sensible, exactitud asistencial y consulta autorizada. |
+| Resultados de laboratorio | 3 | 3 | 3 | Privacidad, exactitud y oportunidad. |
+| Cuentas privilegiadas | 3 | 3 | 3 | Un compromiso podría ampliar el alcance de una intrusión. |
+| Base de datos central | 3 | 3 | 3 | Concentra información clínica y administrativa. |
+| Copias de seguridad | 3 | 3 | 3 | Son clave para recuperar operación y datos. |
 
-- Identificar activos, procesos críticos y riesgos.
-- Proteger con control de acceso, actualización y respaldo.
-- Detectar mediante monitoreo y revisión de registros.
-- Responder mediante procedimientos y responsables definidos.
-- Recuperarse mediante restauración probada y continuidad operativa.
+El inventario completo —con ID, categoría, propietario, justificación, puntaje y procedencia— está en [02_inventario_y_clasificacion_activos_cid.md](../evidencias/02_inventario_y_clasificacion_activos_cid.md) y [inventario-activos.csv](../evidencias/inventario-activos.csv). El diagrama inicial y editable está en [03_diagrama_general_entorno_inicial.md](../evidencias/03_diagrama_general_entorno_inicial.md) y [03_diagrama_general_entorno_inicial.drawio](../evidencias/03_diagrama_general_entorno_inicial.drawio).
 
-### Gestión de riesgos
+### Fundamentos, estándares y controles
 
-La clínica debe documentar activos, amenazas, vulnerabilidades, probabilidad, impacto, nivel de riesgo y tratamiento. La valoración debe revisarse cuando cambien servicios, usuarios, permisos o amenazas relevantes.
+Confidencialidad, integridad y disponibilidad orientan la protección de los datos; autenticación y autorización limitan el acceso; trazabilidad y no repudio requieren identidades individuales y registros protegidos; continuidad requiere preparación de recuperación. Las medidas de la tabla son propuestas, no controles cuya implantación se haya comprobado.
 
-### Políticas internas propuestas
-
-- Política de uso aceptable de equipos y sistemas.
-- Política de cuentas, contraseñas y autenticación reforzada.
-- Política de mínimo privilegio y revisión periódica de roles.
-- Política de respaldo, conservación y restauración.
-- Política de uso de dispositivos móviles.
-- Política de acceso físico a áreas técnicas y equipos.
-- Política de reporte y atención de incidentes.
-- Política de acceso remoto y uso de redes.
-
-Las políticas deben incluir responsables, alcance, sanciones proporcionales, revisión periódica y mecanismos de capacitación.
-
-## 2.3. Medidas de seguridad física y lógica aplicables
-
-| Tipo | Medida | Aplicación |
+| Necesidad del caso | Ejemplo de control | Referencia orientativa |
 |---|---|---|
-| Física | Control de acceso al área técnica | Llaves, tarjetas o registro de ingreso a servidores y equipos críticos |
-| Física | Protección contra polvo, calor y humedad | Ubicar infraestructura en un área ventilada y protegida |
-| Física | Bloqueo de equipos | Cierres físicos o controles de cable para estaciones críticas |
-| Física | Pantallas con protección visual | Evitar exposición involuntaria de historias clínicas en áreas públicas |
-| Física | Apagado y custodia de dispositivos móviles | Políticas de uso y almacenamiento seguro |
-| Lógica | Antivirus o EDR | Protección de estaciones y detección de comportamiento sospechoso |
-| Lógica | Actualizaciones | Parches periódicos de sistemas operativos y aplicaciones |
-| Lógica | Gestión de contraseñas | Contraseñas robustas, renovación basada en riesgo y autenticación reforzada |
-| Lógica | Políticas de usuarios | Alta, modificación, suspensión y baja formal de cuentas |
-| Lógica | Segmentación de red | Separar usuarios, servidores, invitados y administración |
-| Lógica | Cifrado | Proteger canales HTTPS y datos sensibles según alcance técnico |
-| Lógica | Copias de seguridad | Respaldo periódico, pruebas de restauración y almacenamiento protegido |
-| Lógica | Registro de eventos | Trazabilidad de accesos y cambios relevantes |
-| Lógica | Gestión de vulnerabilidades | Inventario de servicios, revisión de configuraciones y corrección priorizada |
+| Controlar quién accede | Cuentas individuales, MFA privilegiada y mínimo privilegio | ISO/IEC 27002 5.16–5.18; NIST CSF PR.AA-01/03/05; CIS Controls 5 y 6 |
+| Recuperar datos | Copias protegidas, separadas y restauración probada | ISO/IEC 27002 8.13; NIST CSF PR.DS-11; CIS 11.2 |
+| Investigar cambios | Registro protegido, revisión y alertas | ISO/IEC 27002 8.15–8.16; NIST CSF DE.CM-01; CIS 8.2 |
+| Reducir exposición | Gestión de vulnerabilidades y parches | ISO/IEC 27002 8.8; NIST CSF PR.PS-02; CIS Control 7 |
+| Limitar movimiento | Separar red interna y red de invitados | ISO/IEC 27002 8.22; NIST CSF PR.IR-01; CIS Control 12 |
 
-## 2.4. Tabla activo–amenaza–vulnerabilidad–impacto–control
+ISO/IEC 27001 se utiliza como referencia para la gestión de riesgos, el tratamiento, las responsabilidades y la revisión; ISO/IEC 27002 orienta la selección de controles. NIST CSF 2.0 ofrece un ciclo integral: Govern, Identify, Protect, Detect, Respond y Recover. CIS Controls v8.1 se emplea como referencia complementaria. No se declara nivel IG1 ni se atribuye ese nivel a salvaguardas específicas sin verificarlo en el catálogo oficial completo.
 
-| Activo | Amenaza | Vulnerabilidad | Impacto | Control recomendado |
-|---|---|---|---|---|
-| Historia clínica | Acceso no autorizado | Permisos excesivos o cuentas compartidas | Divulgación de datos sensibles y pérdida de confianza | Mínimo privilegio, autenticación individual y registro de accesos |
-| Resultados de laboratorio | Modificación o borrado | Falta de controles de integridad y respaldo insuficiente | Diagnóstico incorrecto o atención tardía | Controles de integridad, respaldo y trazabilidad |
-| Aplicación web | Robo de credenciales | Contraseña débil o ausencia de autenticación reforzada | Acceso a citas, datos personales o funciones administrativas | Contraseñas robustas, bloqueo y autenticación reforzada |
-| Aplicación web | Ataque de formularios o API | Validación insuficiente de entradas | Compromiso de datos o indisponibilidad | Validación centralizada, consultas preparadas y revisión segura |
-| Base de datos central | Acceso excesivo de cuentas | Privilegios innecesarios | Modificación masiva o divulgación | Cuentas separadas por función, mínimo privilegio y auditoría |
-| Base de datos central | Pérdida de información | Respaldo inexistente o no probado | Interrupción y reconstrucción costosa | Copias periódicas, prueba de restauración y almacenamiento protegido |
-| Red LAN | Propagación de malware | Segmentación insuficiente | Interrupción de varios servicios | VLAN, filtrado, protección de endpoints y monitoreo |
-| Red Wi-Fi | Acceso no autorizado | Contraseñas compartidas o cifrado débil | Intercepción o uso indebido | WPA2 o WPA3, claves administrativas segregadas y red de invitados |
-| Firewall o router | Configuración insegura | Servicios innecesarios o reglas permisivas | Exposición de servicios internos | Revisión de reglas, cierre de puertos y administración restringida |
-| Equipos de cómputo | Malware o phishing | Usuarios sin capacitación o sistemas sin actualizar | Robo de credenciales y propagación | Capacitación, parches, protección de endpoints y filtrado |
-| Copias de seguridad | Borrado o ransomware | Copias conectadas a la red sin protección | Imposibilidad de recuperación | Separación lógica, cifrado, control de acceso y restauraciones periódicas |
+La tabla de controles completa, diez medidas físicas y lógicas, amenazas y perfiles hipotéticos, justificaciones, riesgos asociados y límites de aplicación se encuentra en [04_tablas_controles_y_matriz_riesgos.md](../evidencias/04_tablas_controles_y_matriz_riesgos.md).
 
-# 3. Gestión del riesgo, amenazas y vulnerabilidades
+### Gestión de riesgos y priorización
 
-## 3.1. Amenazas internas y externas
+La probabilidad y el impacto se estiman cualitativamente de 1 a 5. El nivel es el producto `P × I`: crítico 16–25, alto 10–15, moderado 5–9 y bajo 1–4. Para cada riesgo se documenta el activo, amenaza, vulnerabilidad, tratamiento, plazo y procedencia.
 
-### Amenazas internas
+| Prioridad | Riesgo | P × I | Tratamiento principal |
+|:-:|---|:-:|---|
+| 1 | R-02: ransomware y pérdida de datos por respaldo no aislado/probado | 4 × 5 = 20, crítico | Separar copias, restringir borrado y probar restauración. |
+| 2 | R-03: phishing de una cuenta privilegiada sin MFA | 4 × 5 = 20, crítico | MFA, cuentas administrativas separadas y alertas. |
+| 3 | R-04: propagación de malware por falta de segmentación | 4 × 4 = 16, crítico | Segmentar, filtrar flujos y proteger endpoints. |
+| 4 | R-08: malware en equipos sin actualizar | 4 × 4 = 16, crítico | Inventario, parches priorizados y protección de endpoints. |
+| 5 | R-01: acceso no autorizado a historia clínica por permisos no revisados | 3 × 5 = 15, alto | Mínimo privilegio, recertificación y auditoría. |
 
-- Usuario negligente que usa credenciales débiles o abre enlaces fraudulentos.
-- Cuenta compartida que impide atribuir acciones a una persona.
-- Error humano en la carga, modificación o eliminación de registros.
-- Privilegios excesivos que amplían el impacto de un error o un uso indebido.
-- Usuario interno malintencionado que consulta o modifica información fuera de su función.
-- Configuración insegura realizada por falta de revisión técnica.
-- Pérdida o robo de equipos con sesiones abiertas.
-- Incumplimiento de políticas de uso y custodia.
+La prioridad considera puntuación, posible efecto sobre privacidad y atención, alcance, esfuerzo y facilidad de mitigación. La matriz completa con **12 riesgos**, justificaciones y mapa de calor se encuentra en [04_tablas_controles_y_matriz_riesgos.md](../evidencias/04_tablas_controles_y_matriz_riesgos.md) y [matriz-riesgos.csv](../evidencias/matriz-riesgos.csv).
 
-### Amenazas externas
+### Síntesis
 
-- Malware y ransomware dirigido a estaciones o servidores.
-- Phishing para obtener credenciales administrativas o clínicas.
-- Acceso no autorizado desde Internet o redes inalámbricas.
-- Interceptación en una red inalámbrica mal configurada.
-- Ataques automatizados contra el portal de citas o servicios expuestos.
-- Ataques contra la base de datos por credenciales débiles o aplicaciones vulnerables.
-- Fallas o interrupciones de proveedores de Internet o servicios en la nube.
-- Competidores o actores oportunistas interesados en información de la organización.
+- **Inventario:** 18 activos en nueve categorías; los activos clínicos, credenciales y respaldos concentran criticidad.
+- **Controles:** se distinguieron controles hipotéticamente presentes, brechas y medidas propuestas.
+- **Riesgos:** 4 críticos, 8 altos y 0 moderados o bajos en esta valoración inicial. Esta distribución refleja los escenarios elegidos, no una tasa empírica.
+- **Tratamiento:** primero cuentas privilegiadas y recuperación; después segmentación, parches, aplicación, registros, dispositivos y continuidad.
+- **Procedencia:** los componentes de la clínica son generados; CID, probabilidad, impacto y prioridad son juicios del analista; marcos y estándares son fuentes públicas.
 
-## 3.2. Perfiles de atacantes
+## Conclusiones
 
-| Perfil | Motivación probable | Capacidades o comportamiento | Exposición en el caso |
-|---|---|---|---|
-| Usuario interno negligente | Conveniencia o desconocimiento | Reutiliza contraseñas, comparte equipos o abre enlaces engañosos | Alta |
-| Usuario interno malintencionado | Beneficio personal, venganza o intención de alterar datos | Abusa de permisos legítimos o evita controles | Media |
-| Atacante externo | Obtención de datos o interrupción | Explota servicios expuestos, credenciales robadas o vulnerabilidades | Alta |
-| Ciberdelincuente | Extorsión o venta de datos | Usa phishing, malware y automatización | Alta |
-| Bot automatizado | Búsqueda masiva de vulnerabilidades | Realiza conexiones repetidas y prueba credenciales o rutas conocidas | Alta |
-| Competidor desleal | Acceso a información estratégica | Puede intentar ingeniería social o acceso indebido | Baja a media |
-| Actor oportunista | Aprovechamiento de errores visibles | Prueba contraseñas, dispositivos o configuraciones conocidas | Media |
+1. La clasificación CID permite explicar por qué la historia clínica, los resultados, las credenciales y las copias requieren protección reforzada.
+2. Una cuenta privilegiada comprometida y una recuperación no probada pueden aumentar considerablemente el impacto de incidentes hipotéticos.
+3. La prioridad recomendada es proporcional al riesgo: proteger identidades y respaldos, limitar el movimiento entre redes, actualizar equipos y mejorar la trazabilidad.
+4. Las relaciones con ISO, NIST y CIS apoyan la justificación, pero no acreditan certificación ni cumplimiento formal.
+5. El caso, los puntajes y la arquitectura son supuestos académicos. Antes de aplicar estas medidas en una organización real se requerirían datos autorizados, validación de responsables y evaluación del contexto.
 
-## 3.3. Matriz básica de riesgos
+## Bibliografía
 
-Escala cualitativa:
+Center for Internet Security. (s. f.). *CIS Critical Security Controls version 8.1*. https://www.cisecurity.org/controls/v8-1
 
-- Probabilidad: Baja 1, Media 2, Alta 3.
-- Impacto: Bajo 1, Medio 2, Alto 3.
-- Nivel: producto de probabilidad e impacto. Bajo 1 a 2, Medio 3 a 4, Alto 6 a 9.
+International Organization for Standardization. (2022a). *ISO/IEC 27001:2022 Information security, cybersecurity and privacy protection — Information security management systems — Requirements*. https://www.iso.org/standard/27001
 
-| ID | Activo afectado | Amenaza | Vulnerabilidad | Probabilidad | Impacto | Nivel | Tratamiento recomendado |
-|---|---|---:|---|---:|---:|---:|---|
-| R01 | Historia clínica | Acceso no autorizado | Permisos excesivos | 2 | 3 | 6, Alto | Mínimo privilegio, autenticación reforzada y auditoría |
-| R02 | Base de datos central | Pérdida o cifrado por ransomware | Copias insuficientes o no probadas | 2 | 3 | 6, Alto | Respaldo protegido, separación lógica y pruebas de restauración |
-| R03 | Credenciales administrativas | Phishing | Ausencia de autenticación reforzada | 3 | 3 | 9, Alto | Capacitación, autenticación reforzada y alertas |
-| R04 | Red interna | Propagación de malware | Falta de segmentación | 2 | 3 | 6, Alto | VLAN, filtrado, protección de endpoints y monitoreo |
-| R05 | Aplicación web | Ataque mediante formularios o API | Validación insuficiente | 2 | 3 | 6, Alto | Validación de entradas y controles de desarrollo seguro |
-| R06 | Resultados de laboratorio | Modificación de registros | Falta de trazabilidad o integridad | 1 | 3 | 3, Medio | Firmado o auditoría de cambios y revisión por roles |
-| R07 | Red Wi-Fi | Acceso no autorizado | WPA débil o clave compartida | 2 | 2 | 4, Medio | WPA2 o WPA3, aislamiento de invitados y revisión periódica |
-| R08 | Equipos de cómputo | Malware | Sistemas sin actualizar | 3 | 2 | 6, Alto | Parches, protección de endpoints y control de aplicaciones |
-| R09 | Copias de seguridad | Borrado por usuario o malware | Acceso de cuentas administrativas | 2 | 3 | 6, Alto | Acceso restringido, cifrado y separación de respaldos |
-| R10 | Servicios críticos | Interrupción de Internet o electricidad | Dependencias no documentadas | 2 | 2 | 4, Medio | Procedimientos de continuidad y alternativas operativas |
-| R11 | Área técnica | Acceso físico no autorizado | Control de ingreso débil | 1 | 3 | 3, Medio | Registro de acceso, llaves controladas y supervisión |
-| R12 | Equipos móviles | Robo o pérdida | Falta de bloqueo o cifrado | 1 | 2 | 2, Bajo | Bloqueo automático, cifrado y borrado administrativo |
+International Organization for Standardization. (2022b). *ISO/IEC 27002:2022 Information security, cybersecurity and privacy protection — Information security controls*. https://www.iso.org/standard/75652.html
 
-La matriz completa se presenta también en formato de soporte en `evidencias/matriz-riesgos.csv`.
+National Institute of Standards and Technology. (2024). *The NIST Cybersecurity Framework (CSF) 2.0* (NIST CSWP 29). https://doi.org/10.6028/NIST.CSWP.29
 
-## 3.4. Priorización y tratamiento de riesgos
+Universidad Estatal Amazónica. (2026). *Guía de Prácticas #01: Seguridad Informática* [Material académico del curso].
 
-### Atención inmediata
+## Anexos
 
-Las acciones siguientes deben atenderse antes de ampliar otros proyectos tecnológicos:
+- [Registro de procedencia de datos](../evidencias/05_registro_procedencia_datos.md)
+- [Contexto organizacional](../evidencias/01_contexto_organizacion_fuentes.md)
+- [Inventario y clasificación CID](../evidencias/02_inventario_y_clasificacion_activos_cid.md)
+- [Diagrama editable](../evidencias/03_diagrama_general_entorno_inicial.drawio)
+- [Vista previa del diagrama](../evidencias/03_diagrama_general_entorno_inicial.png)
+- [Controles, matriz 5 × 5 y mapa de calor](../evidencias/04_tablas_controles_y_matriz_riesgos.md)
+- [Inventario de activos en CSV](../evidencias/inventario-activos.csv)
+- [Matriz de riesgos en CSV](../evidencias/matriz-riesgos.csv)
 
-1. Proteger las cuentas administrativas y de acceso clínico mediante autenticación reforzada y gestión de sesiones.
-2. Implementar respaldo protegido y probar el proceso de restauración.
-3. Aplicar mínimo privilegio a la base de datos y a las aplicaciones.
-4. Actualizar sistemas operativos y aplicaciones.
-5. Segmentar la red y proteger los equipos frente a malware.
-6. Revisar controles de acceso a la aplicación web y validar entradas.
+---
 
-La prioridad se basa en el nivel Alto y en la posibilidad de afectar simultáneamente confidencialidad, integridad o disponibilidad.
-
-### Controles preventivos
-
-- Capacitación sobre phishing e ingeniería social.
-- Contraseñas robustas y cuentas individuales.
-- Segmentación y cifrado inalámbrico.
-- Revisión periódica de permisos.
-- Políticas de uso aceptable y gestión de dispositivos móviles.
-- Actualización y gestión de vulnerabilidades.
-
-### Controles correctivos
-
-- Revocación inmediata de cuentas comprometidas.
-- Restauración de datos desde respaldos verificados.
-- Corrección de permisos excesivos y configuraciones inseguras.
-- Eliminación de malware y revisión de la causa raíz.
-- Recuperación de registros alterados mediante copias o auditorías.
-
-### Controles de monitoreo
-
-- Registro de inicios de sesión y cambios de privilegios.
-- Revisión periódica de alertas de seguridad y eventos críticos.
-- Monitoreo de disponibilidad de servicios.
-- Registro de conexiones inalámbricas y actividades administrativas.
-- Revisión periódica de la matriz de riesgos y de incidentes.
-
-## Conclusiones de la Entrega 01
-
-La Clínica Integral Amazónica del Sur requiere una protección diferenciada según la criticidad de sus activos. La historia clínica, los resultados de laboratorio, las credenciales, el servidor de aplicaciones, la base de datos y las copias de seguridad presentan el mayor interés por la sensibilidad y la continuidad del servicio.
-
-Los riesgos de mayor prioridad están asociados al robo de credenciales administrativas, la propagación de malware, el acceso no autorizado a la base de datos, los fallos de respaldo y las vulnerabilidades de la aplicación web. Su tratamiento debe combinar controles físicos, técnicos, administrativos y de monitoreo.
-
-La organización puede iniciar un esquema de seguridad basado en ISO/IEC 27001 e ISO/IEC 27002, el marco de ciberseguridad del NIST y prácticas de gestión de riesgos. Las decisiones deben quedar documentadas y revisarse periódicamente, manteniendo siempre pruebas y intervenciones dentro de entornos controlados o autorizados.
-
-## Referencias conceptuales
-
-International Organization for Standardization. (2022). ISO/IEC 27001:2022: Information security, cybersecurity and privacy protection — Information security management systems — Requirements.
-
-International Organization for Standardization. (2022). ISO/IEC 27002:2022: Information security, cybersecurity and privacy protection — Information security controls.
-
-National Institute of Standards and Technology. (2018). Framework for Improving Critical Infrastructure Cybersecurity, versión 1.1.
-
-Universidad Estatal Amazónica. (2026). Guía de Prácticas del Componente Práctico-Experimental: Guía de Prácticas #01, Seguridad Informática.
+**Firma del estudiante:** ______________________________________________

@@ -6,12 +6,14 @@
 
 ## Estado de entrega
 
-- [x] Informe en PDF y fuente Markdown.
+- [x] Informe adaptado al formato institucional y fuente Markdown.
+- [x] PDF de esta versión del informe exportado.
+- [ ] Revisar visualmente todas sus páginas.
 - [x] Diapositivas Marp de 10 láminas, PDF y fuente editable.
 - [x] Guion de exposición sincronizado con las diapositivas.
 - [x] Inventario, diagrama conceptual, matriz 5 × 5 y registro de procedencia.
 - [ ] Grabar y subir el video de 5 a 7 minutos; pegar su enlace con permiso de visualización.
-- [ ] Personalizar nombres/fecha, revisar el PDF y verificar el repositorio público antes de enviar.
+- [ ] Revisar el PDF exportado y verificar el repositorio público antes de enviar.
 
 ## Video de exposición
 
@@ -23,8 +25,9 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 
 ### Informe
 
-- [Informe de avance en PDF](documento/INFORME_AVANCE_01.pdf)
-- [Fuente Markdown del informe](documento/INFORME_AVANCE_01.md)
+- [Informe de entrega adaptado al formato institucional (fuente Markdown)](documento/INFORME_ENTREGA_01.md)
+- [Informe de entrega adaptado al formato institucional (PDF)](documento/INFORME_ENTREGA_01.pdf)
+- [Informe de avance anterior (referencia)](documento/INFORME_AVANCE_01.md)
 
 ### Presentación y video
 
@@ -51,9 +54,9 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 | Criterio | Puntos | Evidencia y estado |
 |---|:-:|---|
 | Organización, activos y diagrama inicial | 2 | Contexto, inventario de 18 activos, clasificación CID y diagrama conceptual. **Preparado; validar antes de entregar.** |
-| Fundamentos, estándares y controles | 1 | Informe §4.2 y evidencias §1–2. La relación CIS está documentada sin afirmar IG1 no verificado. |
+| Fundamentos, estándares y controles | 1 | Resultados del informe y evidencias §1–2. La relación CIS está documentada sin afirmar IG1 no verificado. |
 | Matriz y priorización de riesgos | 3 | 12 riesgos, justificación P/I, tratamientos, plazos y mapa de calor 5 × 5. |
-| Informe y evidencias | 1 | Informe PDF/Markdown y evidencias relacionadas. Personalizar campos y revisar exportación. |
+| Informe y evidencias | 1 | Informe en PDF/Markdown adaptado al formato y evidencias relacionadas. **Revisar el PDF final antes de entregar.** |
 | Diapositivas y guion | 1 | Presentación de 10 láminas Marp y guion cronometrado coherente. |
 | Video grabado | 1 | **Pendiente:** grabar 5–7 minutos y añadir enlace accesible para el docente. |
 | Repositorio y organización | 1 | Índice y archivos organizados. Verificar que el repositorio esté público y abra sin iniciar sesión. |
@@ -71,8 +74,9 @@ No se incluyen datos de pacientes, credenciales, direcciones IP reales ni diagra
 
 ## Lista final antes de entregar
 
-- [ ] Completar los campos de estudiante, docente y fecha en el informe y la portada.
-- [ ] Revisar el informe PDF página por página y abrir el PDF de las diapositivas.
+- [x] Incorporar los nombres del equipo y la fecha indicados en el formato institucional.
+- [x] Exportar el informe adaptado a PDF.
+- [ ] Revisar cada página del informe y abrir el PDF de las diapositivas.
 - [ ] Confirmar que no haya diferencias en las cifras entre informe, presentación y guion.
 - [ ] Grabar el video, confirmar su duración y añadir el enlace compartido en esta sección.
 - [ ] Probar el enlace de video con acceso de visualización y desde una ventana privada.
