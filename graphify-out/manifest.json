@@ -7,9 +7,9 @@
     "ast_empty": true
   },
   "README.md": {
-    "mtime": 1797194093.0845075,
-    "seen": 1797196262.7076175,
-    "ast_hash": "bdaad525aac7e8af5401fd0f671e099c",
+    "mtime": 1797542151.2983687,
+    "seen": 1797542853.2105913,
+    "ast_hash": "b77dfdeec4ad38f82e058d4019cede6c",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -79,9 +79,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/NOTAS_BASE_PRESENTACION.md": {
-    "mtime": 1797541343.9334261,
-    "seen": 1797541696.4938009,
-    "ast_hash": "18616b12f80e5743c6c376b0e5ea7b6e",
+    "mtime": 1797542526.0292616,
+    "seen": 1797542853.2106247,
+    "ast_hash": "a8202a60faa604d40195231f89a2064b",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/TABLAS_RESUMEN_ENTREGA_01.md": {
@@ -145,9 +145,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
-    "mtime": 1797538894.3397367,
-    "seen": 1797539479.791164,
-    "ast_hash": "7455690bf1594bab7f9bf7f303f107a1",
+    "mtime": 1797542629.6704104,
+    "seen": 1797542853.210623,
+    "ast_hash": "b5ba30c6dfb27c278e7f805d8feac4bf",
     "semantic_hash": ""
   },
   "guia/GUIA_PASO_A_PASO_ENTREGA_01.md": {
@@ -163,9 +163,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf": {
-    "mtime": 1797538910.5834723,
-    "seen": 1797539479.7911775,
-    "ast_hash": "cf4b9535cbdab7798988dfc9410eda81",
+    "mtime": 1797542667.3359778,
+    "seen": 1797542853.210639,
+    "ast_hash": "14d168a234794c34410be5d6feb22c0d",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.png": {
