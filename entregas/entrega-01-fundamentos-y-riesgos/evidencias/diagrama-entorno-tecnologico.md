@@ -1,3 +1,7 @@
+# Diagrama anterior — usar el diagrama general inicial vigente
+
+Este diagrama es una versión previa. Para la entrega actual consulta [03_diagrama_general_entorno_inicial.md](03_diagrama_general_entorno_inicial.md), su fuente draw.io y la vista PNG.
+
 # Diagrama general del entorno tecnológico
 
 ## Fuente editable

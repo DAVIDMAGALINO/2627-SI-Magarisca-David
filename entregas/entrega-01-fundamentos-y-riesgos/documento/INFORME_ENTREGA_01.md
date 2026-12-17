@@ -1,3 +1,7 @@
+# Borrador anterior — no usar para la entrega
+
+Este archivo corresponde a una versión previa. La versión vigente, alineada con la guía y con las evidencias actuales, es [INFORME_AVANCE_01.md](INFORME_AVANCE_01.md); consulta también su PDF. No cites cifras ni controles de este borrador.
+
 # Entrega 01: Fundamentos y riesgos
 
 ## Asignatura

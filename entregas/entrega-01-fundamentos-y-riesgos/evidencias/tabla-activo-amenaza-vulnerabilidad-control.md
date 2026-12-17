@@ -1,3 +1,7 @@
+# Tabla de referencia anterior — usar la matriz vigente
+
+Este archivo es una referencia de una versión previa. Para datos vigentes, usa [la matriz de riesgos y controles](04_tablas_controles_y_matriz_riesgos.md).
+
 # Tabla activo–amenaza–vulnerabilidad–impacto–control
 
 | Activo | Amenaza | Vulnerabilidad | Impacto | Control recomendado |

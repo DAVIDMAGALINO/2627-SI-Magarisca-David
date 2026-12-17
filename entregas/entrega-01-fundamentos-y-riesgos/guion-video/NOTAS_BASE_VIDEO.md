@@ -1,60 +1,26 @@
-# Notas base para la exposición de la Entrega 01
+# Notas para grabar el video de la Entrega 01
 
-La grabación del video corresponde exclusivamente al estudiante y debe realizarse después de revisar y aprobar el informe consolidado.
+El video debe durar entre **5 y 7 minutos** y explicar el caso, un riesgo prioritario y su tratamiento. El video aún no está grabado; estas instrucciones no lo sustituyen ni constituyen evidencia audiovisual.
 
-Este documento es una guía de preparación, no un guion grabado ni una simulación audiovisual.
+## Preparación
 
-## Secuencia sugerida
+1. Revisa el informe, las diapositivas, el diagrama y la matriz para que las cifras coincidan.
+2. Usa la [presentación de 10 láminas](../presentacion/DIAPOSITIVAS_AVANCE_01.md) y el [guion cronometrado](GUION_EXPOSICION_AVANCE_01.md).
+3. Reemplaza el nombre y la fecha en la portada. Ensaya con cronómetro; habla con naturalidad, no es necesario leer literalmente.
+4. Graba con PowerPoint, Teams, OBS o una herramienta disponible. Comprueba micrófono, pantalla compartida, legibilidad y duración.
+5. Sube el archivo a OneDrive o Teams y configura permiso de visualización para el docente.
+6. Copia el enlace compartido en la sección **Video de exposición** del `README.md` de esta entrega.
+7. Abre el enlace desde una ventana privada o con otra cuenta y confirma que se reproduce sin solicitar acceso.
 
-### Apertura
+## Estructura sugerida
 
-Presentar nombre, asignatura, unidad y caso de estudio ficticio.
+El guion está sincronizado con 10 láminas y tiene una duración objetivo cercana a 6 minutos. Presenta el escenario ficticio, los activos CID, el método de riesgo, R-02 (respaldo insuficiente ante ransomware), su tratamiento y las limitaciones del análisis.
 
-### Organización
+## Comprobación antes de entregar
 
-Describir la actividad de la clínica, sus áreas, usuarios internos y la atención en línea de los pacientes.
-
-### Entorno tecnológico
-
-Mostrar el diagrama general y explicar la LAN, la Wi-Fi institucional, la red de invitados, Internet, el servidor de aplicaciones y la base de datos.
-
-### Activos y clasificación
-
-Presentar los activos críticos y explicar la clasificación CID con ejemplos claros.
-
-### Fundamentos y estándares
-
-Explicar cómo se aplican confidencialidad, integridad, disponibilidad, autenticación, autorización, trazabilidad, no repudio y continuidad.
-
-Relacionar el caso con ISO/IEC 27001, ISO/IEC 27002 y las funciones del marco de ciberseguridad del NIST.
-
-### Riesgos
-
-Presentar amenazas internas y externas, perfiles de atacantes y los riesgos Alto de la matriz.
-
-### Priorización
-
-Explicar por qué se requiere atención inmediata en credenciales, respaldos, actualización, segmentación y aplicación web.
-
-### Cierre
-
-Resumir los hallazgos principales y señalar que el documento constituye la base para el análisis posterior de seguridad web, bases de datos y redes.
-
-## Duración orientativa
-
-- Apertura y organización: 1 minuto.
-- Entorno y activos: 2 minutos.
-- Fundamentos y estándares: 2 minutos.
-- Riesgos y priorización: 3 minutos.
-- Controles y cierre: 2 minutos.
-
-Duración total sugerida dentro de una exposición posterior de 10 a 15 minutos.
-
-## Evidencias permitidas
-
-- Diagrama fuente Mermaid exportado por el estudiante.
-- Inventario de activos.
-- Matriz de riesgos.
-- Tablas de controles.
-
-No incluye capturas falsas, pruebas ejecutadas ni demostraciones técnicas no realizadas.
+- [ ] El video dura entre 5:00 y 7:00.
+- [ ] Se ve con claridad la presentación y se escucha la narración.
+- [ ] Explica el caso, un riesgo prioritario y el tratamiento propuesto.
+- [ ] El enlace compartido reproduce para el docente.
+- [ ] El enlace está escrito en el README de la entrega.
+- [ ] Si se usó voz o avatar generado por IA, se informa en pantalla o en la descripción.

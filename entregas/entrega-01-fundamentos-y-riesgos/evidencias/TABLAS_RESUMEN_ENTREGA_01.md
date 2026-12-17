@@ -1,3 +1,7 @@
+# Referencia anterior — usar la matriz e inventario vigentes
+
+Este resumen pertenece a una versión previa y sus códigos y cifras pueden diferir. Para la entrega actual consulta [el inventario CID](02_inventario_y_clasificacion_activos_cid.md) y [las tablas de controles y matriz](04_tablas_controles_y_matriz_riesgos.md).
+
 # Tablas resumidas de la Entrega 01
 
 ## Inventario de activos de información

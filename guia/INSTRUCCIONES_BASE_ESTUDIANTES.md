@@ -79,4 +79,8 @@ Todo trabajo posterior debe mantenerse dentro de entornos propios, simulados o e
 
 ## Siguiente paso
 
-Elegir una organizacion real o ficticia e iniciar la Entrega 01 con las secciones 1, 2 y 3.
+Elegir una organizacion real o ficticia e iniciar la Entrega 01 con las secciones 1, 2 y 3. Para continuar con el desarrollo paso a paso, consulta la [Guia 2: preparar y entregar la Entrega 01](./GUIA_PASO_A_PASO_ENTREGA_01.md).
+
+## Continuacion: Guia 2
+
+La Guia 2 detalla la convencion para etiquetar datos, los archivos de evidencias, el informe, las diapositivas, el video, el README de la entrega y la revision final contra la rubrica del EVA.

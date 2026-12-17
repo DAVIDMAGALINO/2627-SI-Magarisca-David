@@ -1,19 +1,19 @@
-codigo,activo,tipo,confidencialidad,integridad,disponibilidad,propietario,ubicacion
-A01,Historia clínica,Información,Alta,Alta,Alta,Dirección médica,Base de datos central
-A02,Identificación de pacientes,Información,Alta,Alta,Media,Admisión,Sistema web y base de datos
-A03,Citas médicas,Información,Media,Alta,Media,Admisión y especialidades,Sistema web
-A04,Resultados de laboratorio,Información,Alta,Alta,Alta,Laboratorio,Sistema clínico
-A05,Credenciales de usuarios,Acceso,Alta,Alta,Alta,Soporte TI,Sistemas de autenticación
-A06,Aplicación web,Aplicación,Media,Alta,Alta,Dirección tecnológica,Servidor de aplicaciones
-A07,Servidor de aplicaciones,Servidor,Media,Alta,Alta,Soporte TI,Centro técnico interno
-A08,Base de datos central,Datos,Alta,Alta,Alta,Soporte TI,Centro técnico interno
-A09,Equipos de cómputo,Hardware,Media,Alta,Media,Áreas usuarias,Instalaciones internas
-A10,Dispositivos móviles,Hardware,Alta,Alta,Media,Usuarios autorizados,Instalaciones o traslado autorizado
-A11,Red LAN,Infraestructura,Media,Alta,Alta,Soporte TI,Instalaciones internas
-A12,Red Wi-Fi,Infraestructura,Media,Alta,Media,Soporte TI,Instalaciones internas
-A13,Punto de acceso,Red,Media,Alta,Media,Soporte TI,Áreas internas
-A14,Firewall o router,Seguridad de red,Media,Alta,Alta,Soporte TI,Entrada de red
-A15,Copias de seguridad,Respaldo,Alta,Alta,Alta,Soporte TI,Medio protegido
-A16,Registro de eventos,Información,Alta,Alta,Media,Administración y TI,Sistema centralizado o local
-A17,Credenciales administrativas,Acceso,Alta,Alta,Alta,Dirección y soporte TI,Gestor de accesos
-A18,Datos de farmacia,Información,Alta,Alta,Alta,Farmacia,Sistema administrativo
+id,categoria,activo,propietario_funcional,C,I,D,total,criticidad,justificacion,origen
+ACT-01,Información sensible,Historia clínica,Dirección médica,3,3,3,9,Crítico,"Su divulgación alteración o ausencia puede afectar privacidad y atención.","🟣 activo generado; ⚪ clasificación"
+ACT-02,Información sensible,Identificación de pacientes,Admisión,3,3,2,8,Crítico,"Vincula los registros con una persona y debe mantenerse exacta y restringida.","🟣 activo generado; ⚪ clasificación"
+ACT-03,Información sensible,Citas médicas,Admisión y especialidades,2,3,2,7,Alto,"Una modificación puede causar errores de agenda o retrasos.","🟣 activo generado; ⚪ clasificación"
+ACT-04,Información sensible,Resultados de laboratorio,Laboratorio,3,3,3,9,Crítico,"Requieren privacidad exactitud y disponibilidad oportuna.","🟣 activo generado; ⚪ clasificación"
+ACT-05,Autenticación,Cuentas y credenciales de usuarios,Soporte TIC,3,3,3,9,Crítico,"El uso indebido puede exponer datos y dificulta atribuir acciones.","🟣 activo generado; ⚪ clasificación"
+ACT-06,Aplicación web,Sistema de citas y gestión clínica,Dirección tecnológica,2,3,3,8,Crítico,"Es la interfaz de procesos clínicos y administrativos.","🟣 activo generado; ⚪ clasificación"
+ACT-07,Servidores,Servidor de aplicaciones,Soporte TIC,2,3,3,8,Crítico,"Su indisponibilidad puede interrumpir servicios dependientes.","🟣 activo generado; ⚪ clasificación"
+ACT-08,Bases de datos,Base de datos central,Soporte TIC,3,3,3,9,Crítico,"Centraliza información sensible y registros de operación.","🟣 activo generado; ⚪ clasificación"
+ACT-09,Equipos,Estaciones de trabajo,Áreas usuarias,2,3,2,7,Alto,"Acceden a los sistemas y pueden ser punto de entrada de malware.","🟣 activo generado; ⚪ clasificación"
+ACT-10,Dispositivos móviles,Móviles autorizados,Usuarios autorizados,3,3,2,8,Crítico,"La pérdida de un dispositivo puede exponer sesiones o datos temporales.","🟣 activo generado; ⚪ clasificación"
+ACT-11,Redes LAN/Wi-Fi,Red LAN corporativa,Soporte TIC,2,3,3,8,Crítico,"Conecta áreas y servicios centrales; una falla tiene alcance amplio.","🟣 activo generado; ⚪ clasificación"
+ACT-12,Redes LAN/Wi-Fi,Wi-Fi institucional,Soporte TIC,2,3,2,7,Alto,"Permite acceso inalámbrico a dispositivos autorizados.","🟣 activo generado; ⚪ clasificación"
+ACT-13,Redes LAN/Wi-Fi,Wi-Fi de invitados,Administración y Soporte TIC,1,2,2,5,Medio,"Debe evitar que visitantes alcancen recursos internos.","🟣 activo generado; ⚪ clasificación"
+ACT-14,Redes LAN/Wi-Fi,Firewall/router,Soporte TIC,2,3,3,8,Crítico,"Sus reglas condicionan el acceso externo y la separación de redes.","🟣 activo generado; ⚪ clasificación"
+ACT-15,Servidores / recuperación,Copias de seguridad,Soporte TIC,3,3,3,9,Crítico,"Son esenciales para recuperar información ante pérdida o cifrado.","🟣 activo generado; ⚪ clasificación"
+ACT-16,Información / monitoreo,Registro de eventos,Administración y Soporte TIC,3,3,2,8,Crítico,"Facilita investigar accesos y cambios; debe protegerse contra alteración.","🟣 activo generado; ⚪ clasificación"
+ACT-17,Autenticación,Credenciales privilegiadas,Dirección y Soporte TIC,3,3,3,9,Crítico,"Sus privilegios podrían ampliar el impacto de una cuenta comprometida.","🟣 activo generado; ⚪ clasificación"
+ACT-18,Nube,Correo institucional en la nube,Administración,2,2,2,6,Alto,"Apoya coordinación; el escenario excluye historias clínicas de este servicio.","🟣 activo generado; ⚪ clasificación"

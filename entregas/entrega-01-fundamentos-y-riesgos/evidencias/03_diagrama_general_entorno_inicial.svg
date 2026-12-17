@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1020" viewBox="0 0 1800 1020">
+<rect width="1800" height="1020" fill="#F5F7F6"/>
+<rect width="1800" height="13" fill="#138A85"/>
+<text x="55" y="60" font-family="Arial" font-size="17" font-weight="bold" fill="#138A85">03 / MODELO ACADÉMICO INICIAL</text>
+<text x="55" y="110" font-family="Arial" font-size="34" font-weight="bold" fill="#142B3B">Entorno tecnológico y brechas de control</text>
+<text x="55" y="150" font-family="Arial" font-size="19" fill="#647680">Clínica ficticia · arquitectura supuesta para análisis; no representa una red real</text>
+<rect x="45" y="205" width="220" height="125" rx="18" fill="#FFFFFF" stroke="#647680" stroke-width="2"/>
+<text x="61" y="241" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">PACIENTES</text>
+<text x="61" y="278" font-family="Arial" font-size="16" fill="#20323D">Navegador</text>
+<rect x="325" y="205" width="220" height="125" rx="18" fill="#FFFFFF" stroke="#647680" stroke-width="2"/>
+<text x="341" y="241" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">INTERNET</text>
+<text x="341" y="278" font-family="Arial" font-size="16" fill="#20323D">Acceso externo</text>
+<rect x="605" y="205" width="245" height="125" rx="18" fill="#FFFFFF" stroke="#647680" stroke-width="2"/>
+<text x="621" y="241" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">FIREWALL / ROUTER</text>
+<text x="621" y="278" font-family="Arial" font-size="16" fill="#20323D">Se asume filtrado básico</text>
+<rect x="915" y="205" width="245" height="125" rx="18" fill="#FFFFFF" stroke="#647680" stroke-width="2"/>
+<text x="931" y="241" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">APLICACIÓN WEB</text>
+<text x="931" y="278" font-family="Arial" font-size="16" fill="#20323D">Citas y gestión clínica</text>
+<rect x="1225" y="205" width="245" height="125" rx="18" fill="#FFFFFF" stroke="#647680" stroke-width="2"/>
+<text x="1241" y="241" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">AUTENTICACIÓN</text>
+<text x="1241" y="278" font-family="Arial" font-size="16" fill="#20323D">Usuario/contraseña; MFA no asumida</text>
+<rect x="1535" y="205" width="220" height="125" rx="18" fill="#FFFFFF" stroke="#647680" stroke-width="2"/>
+<text x="1551" y="241" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">BASE DE DATOS</text>
+<text x="1551" y="278" font-family="Arial" font-size="16" fill="#20323D">Información central</text>
+<rect x="70" y="430" width="420" height="165" rx="18" fill="#E5F4F1" stroke="#138A85" stroke-width="2"/>
+<text x="86" y="468" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">RED LAN CORPORATIVA</text>
+<text x="86" y="506" font-family="Arial" font-size="16" fill="#20323D">Areas clínicas y administrativas; VLAN no asumidas.</text>
+<rect x="530" y="430" width="370" height="165" rx="18" fill="#FFFFFF" stroke="#138A85" stroke-width="2"/>
+<text x="546" y="468" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">WI-FI INSTITUCIONAL</text>
+<text x="546" y="506" font-family="Arial" font-size="16" fill="#20323D">Dispositivos autorizados; acceso por función.</text>
+<rect x="940" y="430" width="340" height="165" rx="18" fill="#FBECEA" stroke="#C45C55" stroke-width="2"/>
+<text x="956" y="468" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">WI-FI DE INVITADOS</text>
+<text x="956" y="506" font-family="Arial" font-size="16" fill="#20323D">Aislamiento hacia sistemas clínicos no validado.</text>
+<rect x="1320" y="430" width="400" height="165" rx="18" fill="#FFF2DA" stroke="#D99A36" stroke-width="2"/>
+<text x="1336" y="468" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">REGISTROS LOCALES</text>
+<text x="1336" y="506" font-family="Arial" font-size="16" fill="#20323D">Revisión central y alertas no asumidas.</text>
+<rect x="180" y="690" width="440" height="150" rx="18" fill="#FFF2DA" stroke="#D99A36" stroke-width="2"/>
+<text x="196" y="728" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">RESPALDOS PERIÓDICOS</text>
+<text x="196" y="766" font-family="Arial" font-size="16" fill="#20323D">Aislamiento/restauración no asumidos.</text>
+<rect x="690" y="690" width="410" height="150" rx="18" fill="#EAF0F3" stroke="#647680" stroke-width="2"/>
+<text x="706" y="728" font-family="Arial" font-size="19" font-weight="bold" fill="#142B3B">CORREO EN LA NUBE</text>
+<text x="706" y="766" font-family="Arial" font-size="16" fill="#20323D">Coordinación; no aloja historias clínicas.</text>
+</svg>
