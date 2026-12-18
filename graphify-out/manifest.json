@@ -7,9 +7,9 @@
     "ast_empty": true
   },
   "README.md": {
-    "mtime": 1797617517.7198756,
-    "seen": 1797617562.146539,
-    "ast_hash": "1c2c3a373d236d47cb881eb117d5505d",
+    "mtime": 1797623736.652754,
+    "seen": 1797624793.2286172,
+    "ast_hash": "17c1bf1902fb92093e343bf0e994fb06",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -19,9 +19,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797623162.0168304,
-    "seen": 1797623205.0769951,
-    "ast_hash": "7ca76fe164e3b7fbfd9833ad06ee2121",
+    "mtime": 1797623736.6779687,
+    "seen": 1797624793.228627,
+    "ast_hash": "c95da4bdc684dc6ebafd71782114129e",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -60,18 +60,6 @@
     "ast_hash": "75f4eb89db312234e322e27cbb53d9b5",
     "semantic_hash": ""
   },
-  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.md": {
-    "mtime": 1797538894.3773723,
-    "seen": 1797539479.7911575,
-    "ast_hash": "a401cb09d260a6640e5fde78e702af11",
-    "semantic_hash": ""
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/tabla-activo-amenaza-vulnerabilidad-control.md": {
-    "mtime": 1797538765.3216546,
-    "seen": 1797539479.7911594,
-    "ast_hash": "9ebb3e5e165b14261a95f39e6faed5a0",
-    "semantic_hash": ""
-  },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/NOTAS_BASE_VIDEO.md": {
     "mtime": 1797538178.227329,
     "seen": 1797539479.7911627,
@@ -82,30 +70,6 @@
     "mtime": 1797623162.0373995,
     "seen": 1797623205.077031,
     "ast_hash": "768b6699284fb10026fd919720fd1efb",
-    "semantic_hash": ""
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/TABLAS_RESUMEN_ENTREGA_01.md": {
-    "mtime": 1797538765.304989,
-    "seen": 1797539479.7911553,
-    "ast_hash": "af7f06c85b7868c3fa2f30a554585b0c",
-    "semantic_hash": ""
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.png": {
-    "mtime": 1797194072.0390525,
-    "seen": 1797196262.707647,
-    "ast_hash": "77e107af7b90c1f7b945cd21661764ee",
-    "semantic_hash": ""
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama-entorno-tecnologico.svg": {
-    "mtime": 1797194068.9925084,
-    "seen": 1797196262.7076485,
-    "ast_hash": "466efaf665a5bb19a141fd3391852fd8",
-    "semantic_hash": ""
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
-    "mtime": 1797538941.3369691,
-    "seen": 1797539479.7911427,
-    "ast_hash": "e951ffc2b69b230d71fc6534c8c3b513",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacion_fuentes.md": {
@@ -121,9 +85,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
-    "mtime": 1797536861.4423387,
-    "seen": 1797539479.7911496,
-    "ast_hash": "55f7ce51ed60d2e0b9a06ccb0ac9c339",
+    "mtime": 1797623882.9472969,
+    "seen": 1797624793.2286386,
+    "ast_hash": "c52f8e85cf6463e0a7b2048b07f2c57c",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
@@ -151,15 +115,9 @@
     "semantic_hash": ""
   },
   "guia/GUIA_PASO_A_PASO_ENTREGA_01.md": {
-    "mtime": 1797534506.5591311,
-    "seen": 1797539479.7911732,
-    "ast_hash": "648b86388645dad0bbbcc4cb060a5ef5",
-    "semantic_hash": ""
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.pdf": {
-    "mtime": 1797538965.9701333,
-    "seen": 1797539479.791176,
-    "ast_hash": "fd629d1ea3e6d69f5d9289b8f4c317b8",
+    "mtime": 1797623736.7015016,
+    "seen": 1797624793.2286632,
+    "ast_hash": "4bb4c69371019edaf0ce94012e5a6883",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf": {
