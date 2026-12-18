@@ -1,36 +1,115 @@
-<mxfile host="app.diagrams.net" modified="2026-12-17T19:00:00.000Z" agent="Copilot" version="24.7.17">
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-18T20:21:14Z" agent="Copilot" version="24.7.17">
   <diagram id="entorno-inicial" name="Entorno inicial">
     <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
       <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-        <mxCell id="pat" value="🟣 Pacientes / navegador" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=16;" vertex="1" parent="1"><mxGeometry x="40" y="130" width="190" height="70" as="geometry"/></mxCell>
-        <mxCell id="internet" value="🟢 Internet público" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=16;" vertex="1" parent="1"><mxGeometry x="280" y="130" width="190" height="70" as="geometry"/></mxCell>
-        <mxCell id="fw" value="🟣 Firewall / router&lt;br&gt;Supuesto: filtrado básico" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1"><mxGeometry x="520" y="120" width="220" height="90" as="geometry"/></mxCell>
-        <mxCell id="app" value="🟣 Aplicación web&lt;br&gt;Citas y gestión clínica" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1"><mxGeometry x="800" y="120" width="220" height="90" as="geometry"/></mxCell>
-        <mxCell id="auth" value="🟣 Autenticación&lt;br&gt;Usuario y contraseña&lt;br&gt;MFA privilegiada: no asumida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBECEA;strokeColor=#C45C55;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1080" y="110" width="240" height="110" as="geometry"/></mxCell>
-        <mxCell id="db" value="🟣 Base de datos central" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1"><mxGeometry x="1370" y="125" width="190" height="85" as="geometry"/></mxCell>
-        <mxCell id="staff" value="🟣 Personal clínico y administrativo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=15;" vertex="1" parent="1"><mxGeometry x="80" y="370" width="250" height="80" as="geometry"/></mxCell>
-        <mxCell id="lan" value="🟣 Red LAN&lt;br&gt;VLAN: no asumidas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBECEA;strokeColor=#C45C55;fontSize=15;" vertex="1" parent="1"><mxGeometry x="420" y="360" width="220" height="100" as="geometry"/></mxCell>
-        <mxCell id="wifi" value="🟣 Wi-Fi institucional" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1"><mxGeometry x="720" y="370" width="220" height="80" as="geometry"/></mxCell>
-        <mxCell id="guest" value="🟣 Wi-Fi de invitados&lt;br&gt;Aislamiento: no validado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBECEA;strokeColor=#C45C55;fontSize=15;" vertex="1" parent="1"><mxGeometry x="1010" y="360" width="240" height="100" as="geometry"/></mxCell>
-        <mxCell id="log" value="🟣 Registros locales&lt;br&gt;Revisión central: no asumida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DA;strokeColor=#D99A36;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1300" y="350" width="250" height="100" as="geometry"/></mxCell>
-        <mxCell id="backup" value="🟣 Copias periódicas&lt;br&gt;Aislamiento/prueba: no asumidos" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#FFF2DA;strokeColor=#D99A36;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1330" y="540" width="230" height="100" as="geometry"/></mxCell>
-        <mxCell id="cloud" value="🟣 Correo institucional en nube&lt;br&gt;Sin historias clínicas en este escenario" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=14;" vertex="1" parent="1"><mxGeometry x="850" y="560" width="300" height="85" as="geometry"/></mxCell>
-        <mxCell id="proposal" value="⚪ PROPUESTAS&lt;br&gt;MFA y mínimo privilegio&lt;br&gt;Segmentación de redes e invitados&lt;br&gt;Respaldos separados y restauración probada&lt;br&gt;Monitoreo central de registros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DA;strokeColor=#D99A36;fontSize=15;" vertex="1" parent="1"><mxGeometry x="390" y="540" width="390" height="130" as="geometry"/></mxCell>
-        <mxCell id="edge1" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="pat" target="internet"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge2" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="internet" target="fw"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge3" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="fw" target="app"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge4" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="app" target="auth"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge5" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="auth" target="db"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge6" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="staff" target="lan"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge7" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="lan" target="app"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge8" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="staff" target="wifi"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge9" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="wifi" target="app"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge10" value="aislamiento no validado" style="endArrow=none;dashed=1;html=1;strokeColor=#C45C55;" edge="1" parent="1" source="guest" target="fw"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge11" value="eventos" style="endArrow=block;html=1;strokeColor=#D99A36;" edge="1" parent="1" source="app" target="log"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge12" value="respaldo" style="endArrow=block;html=1;strokeColor=#D99A36;" edge="1" parent="1" source="db" target="backup"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="edge13" value="correo; no datos clínicos" style="endArrow=block;html=1;strokeColor=#647680;" edge="1" parent="1" source="staff" target="cloud"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pat" value="🟣 Pacientes / navegador" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="internet" value="🟢 Internet público" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="280" y="130" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="fw" value="🟣 Firewall / router&lt;br&gt;Supuesto: filtrado básico" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="520" y="120" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="🟣 Aplicación web&lt;br&gt;Citas y gestión clínica" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="800" y="120" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="🟣 Autenticación&lt;br&gt;Usuario y contraseña&lt;br&gt;MFA privilegiada: no asumida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="110" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="🟣 Base de datos central" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="125" width="190" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" value="🟣 Personal clínico y administrativo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="80" y="370" width="250" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lan" value="🟣 Red LAN&lt;br&gt;VLAN: no asumidas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="420" y="360" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="wifi" value="🟣 Wi-Fi institucional" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="720" y="370" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="guest" value="🟣 Wi-Fi de invitados&lt;br&gt;Aislamiento: no validado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBECEA;strokeColor=#C45C55;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="360" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="log" value="🟣 Registros locales&lt;br&gt;Revisión central: no asumida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="350" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="backup" value="🟣 Copias periódicas&lt;br&gt;Aislamiento/prueba: no asumidos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4F1;strokeColor=#138A85;fontSize=15;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="540" width="230" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud" value="🟣 Correo institucional en nube&lt;br&gt;Sin historias clínicas en este escenario" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0F3;strokeColor=#647680;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="850" y="560" width="300" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="pat" target="internet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="internet" target="fw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="fw" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="app" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="staff" target="lan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="lan" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="staff" target="wifi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="wifi" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#647680;strokeWidth=2;" edge="1" parent="1" source="guest" target="fw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" value="eventos" style="endArrow=block;html=1;strokeColor=#D99A36;" edge="1" parent="1" source="app" target="log">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" value="respaldo" style="endArrow=block;html=1;strokeColor=#D99A36;" edge="1" parent="1" source="db" target="backup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" value="correo; no datos clínicos" style="endArrow=block;html=1;strokeColor=#647680;" edge="1" parent="1" source="staff" target="cloud">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seg" value="⚪ Propuesta: segmentación y aislamiento de invitados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DA;strokeColor=#D99A36;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="290" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="mfa" value="⚪ Propuesta: MFA y mínimo privilegio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DA;strokeColor=#D99A36;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="650" y="230" width="290" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="test" value="⚪ Propuesta: respaldo separado, restauración probada y monitoreo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DA;strokeColor=#D99A36;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="700" width="390" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Leyenda: 🟣 generado  🟢 público verificado  ⚪ juicio/propuesta. Modelo académico; no representa una red real." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#20323D;" vertex="1" parent="1">
+          <mxGeometry x="40" y="830" width="1500" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#D99A36;strokeWidth=2;" edge="1" parent="1" source="app" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" value="reduce acceso lateral" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#D99A36;strokeWidth=2;dashed=1;" edge="1" parent="1" source="seg" target="lan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge16" value="aislar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#D99A36;strokeWidth=2;dashed=1;" edge="1" parent="1" source="seg" target="guest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge17" value="reforzar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#D99A36;strokeWidth=2;dashed=1;" edge="1" parent="1" source="mfa" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge18" value="proteger y verificar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#D99A36;strokeWidth=2;dashed=1;" edge="1" parent="1" source="test" target="backup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge19" value="centralizar/revisar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#D99A36;strokeWidth=2;dashed=1;" edge="1" parent="1" source="test" target="log">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
