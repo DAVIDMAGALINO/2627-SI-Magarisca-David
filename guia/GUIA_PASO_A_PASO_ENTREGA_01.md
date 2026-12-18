@@ -185,17 +185,17 @@ Mínimo 12 riesgos. Nivel: Crítico 16–25, Alto 10–15, Moderado 5–9, Bajo 
 > **Cómo se gana el puntaje más alto (3 pts):** que las **probabilidades e impactos estén justificados** (no al azar) y que **expliques por qué priorizas unos riesgos sobre otros**.
 
 ### Paso 5 — Informe en PDF o DOCX
-**Archivo:** `documento/INFORME_AVANCE_01.md` → `documento/INFORME_AVANCE_01.pdf`.
+**Archivo:** `documento/INFORME_ENTREGA_01.md` → `documento/INFORME_ENTREGA_01.pdf`.
 
 ```text
-Redacta el informe formal en documento/INFORME_AVANCE_01.md con la estructura oficial de la UEA: datos informativos, introducción (con citas APA 7 de máximo 5 años), objetivos, desarrollo (escenario y procedimiento, incluyendo el etiquetado de datos), resultados (Secciones 1, 2 y 3 con las tablas), conclusiones parciales, bibliografía y anexos con enlaces a las evidencias.
+Redacta el informe formal en documento/INFORME_ENTREGA_01.md con la estructura oficial de la UEA: datos informativos, introducción (con citas APA 7 de máximo 5 años), objetivos, desarrollo (escenario y procedimiento, incluyendo el etiquetado de datos), resultados (Secciones 1, 2 y 3 con las tablas), conclusiones parciales, bibliografía y anexos con enlaces a las evidencias.
 Usa solo referencias reales que puedas verificar.
 ```
 
 **Convertir el Markdown a PDF** (elige una forma):
 - **VS Code:** extensión *Markdown PDF* → clic derecho → *Export (pdf)*.
 - **Chrome:** abre una vista previa del Markdown y usa *Imprimir → Guardar como PDF*.
-- **Pandoc:** `pandoc INFORME_AVANCE_01.md -o INFORME_AVANCE_01.pdf`.
+- **Pandoc:** `pandoc INFORME_ENTREGA_01.md -o INFORME_ENTREGA_01.pdf`.
 - **Word:** pega o importa el contenido y guarda como `.docx`.
 
 > Revisa el PDF página por página: que las tablas no se corten, que el diagrama se vea y que no queden enlaces rotos.
@@ -306,7 +306,7 @@ git push origin main
 | Organización, activos y diagrama | `evidencias/02_...md`, `evidencias/03_...md`, `.drawio` | 1 y 2 |
 | Fundamentos, estándares y controles | Informe §4.2 y `evidencias/04_...md` (§1 y §1.1) | 3 |
 | Matriz y priorización | `evidencias/04_...md` (§3 y §4) | 4 |
-| Informe y evidencias | `documento/INFORME_AVANCE_01.pdf` | 5 |
+| Informe y evidencias | `documento/INFORME_ENTREGA_01.pdf` | 5 |
 | Diapositivas y guion | `presentacion/` y `guion-video/` | 6 y 7 |
 | Video | Enlace en el README | 8 |
 | Repositorio y organización | `README.md` de la entrega | 9 y 10 |

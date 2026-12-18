@@ -32,7 +32,6 @@ El repositorio separa la guía de trabajo de las cuatro entregas. La primera con
     │   ├── README.md
     │   ├── documento/
     │   │   ├── INFORME_ENTREGA_01.md / .pdf
-    │   │   └── INFORME_AVANCE_01.md / .pdf
     │   ├── evidencias/
     │   │   ├── contexto, inventario de activos y clasificación CID
     │   │   ├── diagramas del entorno (fuentes editables y vistas previas)

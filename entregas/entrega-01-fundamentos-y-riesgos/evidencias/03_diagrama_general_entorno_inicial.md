@@ -51,4 +51,4 @@ flowchart LR
 - **Medidas recomendadas (⚪):** mínimo privilegio, MFA, separación de redes, protección de respaldos y monitoreo.
 - **Origen:** información institucional y arquitectura ficticias; el acceso público a Internet y los nombres de estándares son 🟢, pero no describen a la organización.
 
-El archivo editable para diagrams.net/draw.io es `03_diagrama_general_entorno_inicial.drawio`. La representación se apoya en `diagrama-entorno-tecnologico.png` para su vista previa.
+El archivo editable para diagrams.net/draw.io es `03_diagrama_general_entorno_inicial.drawio`; la vista previa exportada está en `03_diagrama_general_entorno_inicial.png`.

@@ -27,7 +27,6 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 
 - [Informe de entrega adaptado al formato institucional (fuente Markdown)](documento/INFORME_ENTREGA_01.md)
 - [Informe de entrega adaptado al formato institucional (PDF)](documento/INFORME_ENTREGA_01.pdf)
-- [Informe de avance anterior (referencia)](documento/INFORME_AVANCE_01.md)
 
 ### Presentación y video
 
