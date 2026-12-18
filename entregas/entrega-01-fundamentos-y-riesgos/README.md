@@ -9,7 +9,7 @@
 - [x] Informe adaptado al formato institucional y fuente Markdown.
 - [x] PDF de esta versión del informe exportado.
 - [ ] Revisar visualmente todas sus páginas.
-- [x] Diapositivas Marp de 10 láminas, PDF y fuente editable.
+- [x] Presentación PowerPoint del equipo de 10 diapositivas; fuente Marp y PDF conservados como material complementario.
 - [x] Guion de exposición sincronizado con las diapositivas.
 - [x] Inventario, diagrama conceptual, matriz 5 × 5 y registro de procedencia.
 - [ ] Grabar y subir el video de 5 a 7 minutos; pegar su enlace con permiso de visualización.
@@ -31,9 +31,9 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 
 ### Presentación y video
 
-- [Presentación Marp en PDF](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
-- [Fuente Marp editable](presentacion/DIAPOSITIVAS_AVANCE_01.md)
-- [Presentación PowerPoint](presentacion/PRESENTACION_ENTREGA_01.pptx)
+- [Presentación PowerPoint del equipo (versión principal)](presentacion/PRESENTACION_ENTREGA_01.pptx)
+- [Presentación Marp en PDF (material complementario)](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
+- [Fuente Marp editable (material complementario)](presentacion/DIAPOSITIVAS_AVANCE_01.md)
 - [Guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md)
 - [Notas de preparación del video](guion-video/NOTAS_BASE_VIDEO.md)
 
@@ -57,7 +57,7 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 | Fundamentos, estándares y controles | 1 | Resultados del informe y evidencias §1–2. La relación CIS está documentada sin afirmar IG1 no verificado. |
 | Matriz y priorización de riesgos | 3 | 12 riesgos, justificación P/I, tratamientos, plazos y mapa de calor 5 × 5. |
 | Informe y evidencias | 1 | Informe en PDF/Markdown adaptado al formato y evidencias relacionadas. **Revisar el PDF final antes de entregar.** |
-| Diapositivas y guion | 1 | Presentación de 10 láminas Marp y guion cronometrado coherente. |
+| Diapositivas y guion | 1 | Presentación PowerPoint del equipo de 10 diapositivas y guion cronometrado coherente. |
 | Video grabado | 1 | **Pendiente:** grabar 5–7 minutos y añadir enlace accesible para el docente. |
 | Repositorio y organización | 1 | Índice y archivos organizados. Verificar que el repositorio esté público y abra sin iniciar sesión. |
 
