@@ -32,7 +32,7 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 
 - [Presentación PowerPoint del equipo (versión principal)](presentacion/PRESENTACION_ENTREGA_01.pptx)
 - [Presentación del equipo en PDF, exportada del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
-- [Fuente Marp editable (material complementario)](presentacion/DIAPOSITIVAS_AVANCE_01.md)
+- [Fuente Marp editable sincronizada con el contenido del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.md)
 - [Guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md)
 - [Notas de preparación del video](guion-video/NOTAS_BASE_VIDEO.md)
 

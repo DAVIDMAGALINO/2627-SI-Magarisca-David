@@ -41,7 +41,7 @@ El repositorio separa la guía de trabajo de las cuatro entregas. La primera con
     │   │   ├── GUION_EXPOSICION_AVANCE_01.md
     │   │   └── NOTAS_BASE_VIDEO.md
     │   └── presentacion/
-    │       ├── DIAPOSITIVAS_AVANCE_01.md / .pdf
+    │       ├── DIAPOSITIVAS_AVANCE_01.md / .pdf (contenido del PowerPoint)
     │       ├── PRESENTACION_ENTREGA_01.pptx
     │       └── NOTAS_BASE_PRESENTACION.md
     ├── entrega-02-seguridad-web/
@@ -71,7 +71,7 @@ El repositorio separa la guía de trabajo de las cuatro entregas. La primera con
 - [Inventario y clasificación de activos](entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md) · [CSV](entregas/entrega-01-fundamentos-y-riesgos/evidencias/inventario-activos.csv)
 - [Controles y matriz de riesgos](entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md) · [CSV](entregas/entrega-01-fundamentos-y-riesgos/evidencias/matriz-riesgos.csv)
 - [Diagrama inicial del entorno](entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md)
-- [Presentación y guion](entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md) · [guion de exposición](entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md)
+- [Presentación PowerPoint](entregas/entrega-01-fundamentos-y-riesgos/presentacion/PRESENTACION_ENTREGA_01.pptx) · [PDF](entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf) · [guion de exposición](entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md)
 - [Índice de las cuatro entregas](entregas/README.md)
 
 ## Ficha de la práctica

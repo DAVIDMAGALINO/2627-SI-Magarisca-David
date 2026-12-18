@@ -28,48 +28,56 @@ style: |
 ---
 <!-- _class: lead -->
 
-# Seguridad informática
-## Fundamentos, entorno organizacional y gestión de riesgos
+# ENTREGA 01 · SECCIONES 1, 2 Y 3
+## Seguridad informática
 
-**Entrega 01 · Secciones 1, 2 y 3**
+### Fundamentos, entorno organizacional y gestión de riesgos
 
-Clínica Integral Amazónica del Sur<br>
+**Clínica Integral Amazónica del Sur · Caso académico ficticio**
+
 <small><strong>Integrantes:</strong> Chango Alarcón David Hipólito · Castro Moreira Katherine Valeria · Magarisca Lino David Fernando<br>
 <strong>Fecha:</strong> 20 de diciembre de 2026</small>
 
 ---
 
-# 1. El caso y el alcance
+# SECCIÓN 1 · EL CASO Y EL ALCANCE
 
 ### Una clínica ficticia para analizar decisiones reales
 
-| Escenario | Alcance del ejercicio |
+| Dato supuesto | Descripción |
 |---|---|
-| Atención ambulatoria, laboratorio y farmacia | 40 usuarios y 3 personas TIC, como supuestos |
-| Siete áreas funcionales | Admisión, medicina, enfermería, laboratorio, farmacia, administración y TIC |
-| Servicios digitales de citas y gestión clínica | Análisis documental; no se probaron sistemas |
+| 7 áreas funcionales | Admisión, medicina, enfermería, laboratorio, farmacia, administración y TIC |
+| 40 usuarios | Cifra supuesta para el ejercicio |
+| 3 personas TIC | Cifra supuesta para el ejercicio |
 
-**Procedencia:** estructura, tamaño, sistemas y brechas son **generados (🟣)**; las valoraciones son **juicios del analista (⚪)**; los estándares son **fuentes públicas (🟢)**. No se atribuyen datos internos a una clínica real.
+**Escenario:** atención ambulatoria, laboratorio y farmacia.<br>
+**Alcance:** análisis documental; no se probaron sistemas.
+
+**Procedencia:** estructura, tamaño, sistemas y brechas son generados; las valoraciones son juicios del analista; los estándares son fuentes públicas.
 
 ---
 
-# 2. La atención depende de la información
+# SECCIÓN 2 · LA ATENCIÓN DEPENDE DE LA INFORMACIÓN
 
 ### Flujo que debe mantenerse privado, exacto y disponible
 
 **Solicitud de cita** → **Admisión** → **Atención clínica** → **Resultado de laboratorio** → **Seguimiento**
 
-- Una exposición puede afectar la privacidad de la información clínica.
-- Una modificación sin trazabilidad puede reducir la confiabilidad de un resultado.
-- Una interrupción puede retrasar citas y procesos de atención.
+| Necesidad | Consecuencia posible |
+|---|---|
+| **Privacidad** | Una exposición puede afectar la privacidad de la información clínica. |
+| **Confiabilidad** | Una modificación sin trazabilidad puede reducir la confiabilidad de un resultado. |
+| **Disponibilidad** | Una interrupción puede retrasar citas y procesos de atención. |
 
 **Hallazgo de diseño:** la base de datos, las identidades y los respaldos son dependencias compartidas por varias áreas; su protección tiene un efecto transversal.
 
 ---
 
-# 3. Activos prioritarios y clasificación CID
+# SECCIÓN 3 · ACTIVOS PRIORITARIOS Y CLASIFICACIÓN CID
 
-Escala analítica de 1 a 3 por dimensión; **total = C + I + D**. Los puntajes son iniciales y requieren validación de responsables.
+### Cinco activos alcanzan la criticidad máxima
+
+Cada dimensión se puntúa de 1 a 3: confidencialidad (C), integridad (I) y disponibilidad (D). El total es **C + I + D**, con un máximo de 9.
 
 | Activo ilustrativo | C | I | D | Total | Criticidad |
 |---|:-:|:-:|:-:|:-:|---|
@@ -79,11 +87,13 @@ Escala analítica de 1 a 3 por dimensión; **total = C + I + D**. Los puntajes s
 | Base de datos central | 3 | 3 | 3 | 9 | Crítico |
 | Copias de seguridad | 3 | 3 | 3 | 9 | Crítico |
 
-**Inventario completo:** 18 activos en nueve categorías, con ID, propietario, justificación y origen en `evidencias/02_inventario_y_clasificacion_activos_cid.md`.
+El inventario completo contiene **18 activos en nueve categorías**, con propietario y justificación. Los puntajes son iniciales y requieren validación de los responsables de cada activo.
 
 ---
 
-# 4. Entorno inicial: modelo conceptual
+# SECCIÓN 4 · ENTORNO INICIAL
+
+### Un entorno inicial con protecciones básicas, aún por validar
 
 | Zona de usuarios | Servicios y protección | Información y recuperación |
 |---|---|---|
@@ -97,7 +107,9 @@ Escala analítica de 1 a 3 por dimensión; **total = C + I + D**. Los puntajes s
 
 ---
 
-# 5. Fundamentos y marcos aplicados
+# SECCIÓN 5 · FUNDAMENTOS Y MARCOS APLICADOS
+
+### Cuatro necesidades, cuatro medidas y sus referencias
 
 | Necesidad | Medida propuesta | Referencia orientativa |
 |---|---|---|
@@ -111,7 +123,9 @@ ISO/IEC 27001 orienta la gestión de riesgos; ISO/IEC 27002, la selección de co
 ---
 <!-- _class: risk-matrix -->
 
-# 6. Matriz de riesgos 5 × 5
+# SECCIÓN 6 · MATRIZ DE RIESGOS 5 × 5
+
+### Doce escenarios: cuatro críticos y ocho altos
 
 **Nivel = probabilidad × impacto.** Crítico: 16–25 · Alto: 10–15 · Moderado: 5–9 · Bajo: 1–4.
 
@@ -127,9 +141,11 @@ ISO/IEC 27001 orienta la gestión de riesgos; ISO/IEC 27002, la selección de co
 
 ---
 
-# 7. Riesgo prioritario: recuperación ante ransomware
+# SECCIÓN 7 · RIESGO PRIORITARIO
 
-### R-02 · Respaldos sin aislamiento ni restauración probada
+### Primero, respaldos sin aislamiento ni restauración probada
+
+**R-02 · Mitigar**
 
 | Probabilidad | Impacto | Nivel | Tratamiento |
 |:-:|:-:|:-:|---|
@@ -143,7 +159,9 @@ Empata en puntuación con R-03 (cuenta privilegiada); la selección aquí es par
 
 ---
 
-# 8. Hoja de ruta sugerida
+# SECCIÓN 8 · HOJA DE RUTA SUGERIDA
+
+### Proteger identidades y respaldos en los primeros 30 días
 
 | Horizonte | Acciones prioritarias |
 |---|---|
@@ -155,13 +173,18 @@ La secuencia considera nivel e impacto, sensibilidad clínica, esfuerzo y facili
 
 ---
 
-# 9. Conclusiones y límites
+# SECCIÓN 9 · CONCLUSIONES Y LÍMITES
+
+### Proteger identidades y respaldos es la prioridad
+
+**Conclusiones**
 
 - La clasificación CID hace visibles las dependencias críticas: datos clínicos, credenciales, base de datos y recuperación.
 - La primera recomendación es proteger identidades y respaldos; después reducir propagación y exposición.
+
+**Límites**
+
 - Los códigos ISO/NIST/CIS orientan controles, pero **no prueban certificación, cumplimiento ni implantación**.
 - La clínica, su arquitectura, sus debilidades y sus riesgos son ficticios; no se realizaron escaneos ni pruebas.
 
 **Evidencias:** inventario y matriz completos, registro de procedencia, informe y diagrama editable en el repositorio de la Entrega 01.
-
-**Referencias principales:** NIST CSF 2.0 (NIST, 2024); ISO/IEC 27001:2022 y 27002:2022 (ISO, 2022); CIS Controls v8.1 (CIS).
