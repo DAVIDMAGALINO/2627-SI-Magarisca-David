@@ -4,15 +4,76 @@ Repositorio base para desarrollar la **Guía de Prácticas #01** de la asignatur
 
 ## Estado del proyecto
 
-- **Fase actual:** Preparación del entorno base y análisis inicial de la guía.
-- **Actividades técnicas:** Aún no ejecutadas. Esta etapa solo prepara la estructura, documentación y memoria persistente.
-- **Organización del caso de estudio:** Clínica Integral Amazónica del Sur, organización ficticia definida para desarrollar la Entrega 01.
+- **Fase actual:** Entrega 01 desarrollada; quedan pendientes la revisión final del material, la grabación del video y la entrega al docente.
+- **Avance técnico:** El trabajo realizado hasta ahora es documental y conceptual. No se han ejecutado pruebas sobre sistemas.
+- **Organización del caso de estudio:** Clínica Integral Amazónica del Sur, organización ficticia.
 - **Modalidad:** Grupal (3 integrantes):
   - Chango Alarcón David Hipólito.
   - Castro Moreira Katherine Valeria.
   - Magarisca Lino David Fernando.
 - **Guía oficial:** [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](guia/Guia_Practicas_01_Seguridad_Informatica.pdf).
 - **Documento de configuración:** [`guia/INSTRUCCIONES_BASE_ESTUDIANTES.md`](guia/INSTRUCCIONES_BASE_ESTUDIANTES.md).
+- **Guía paso a paso:** [`guia/GUIA_PASO_A_PASO_ENTREGA_01.md`](guia/GUIA_PASO_A_PASO_ENTREGA_01.md).
+
+## Estructura del proyecto
+
+El repositorio separa la guía de trabajo de las cuatro entregas. La primera contiene los productos ya elaborados; las siguientes conservan sus carpetas preparadas para incorporar el trabajo cuando se realicen.
+
+```text
+2627-SI-Magarisca-David/
+├── README.md
+├── guia/
+│   ├── Guia_Practicas_01_Seguridad_Informatica.pdf
+│   ├── INSTRUCCIONES_BASE_ESTUDIANTES.md
+│   └── GUIA_PASO_A_PASO_ENTREGA_01.md
+└── entregas/
+    ├── README.md
+    ├── entrega-01-fundamentos-y-riesgos/
+    │   ├── README.md
+    │   ├── documento/
+    │   │   ├── INFORME_ENTREGA_01.md / .pdf
+    │   │   └── INFORME_AVANCE_01.md / .pdf
+    │   ├── evidencias/
+    │   │   ├── contexto, inventario de activos y clasificación CID
+    │   │   ├── diagramas del entorno (fuentes editables y vistas previas)
+    │   │   ├── controles, matriz de riesgos y archivos CSV
+    │   │   └── registro de procedencia de datos
+    │   ├── guion-video/
+    │   │   ├── GUION_EXPOSICION_AVANCE_01.md
+    │   │   └── NOTAS_BASE_VIDEO.md
+    │   └── presentacion/
+    │       ├── DIAPOSITIVAS_AVANCE_01.md / .pdf
+    │       ├── PRESENTACION_ENTREGA_01.pptx
+    │       └── NOTAS_BASE_PRESENTACION.md
+    ├── entrega-02-seguridad-web/
+    │   ├── README.md
+    │   ├── documento/
+    │   ├── evidencias/
+    │   ├── guion-video/
+    │   └── presentacion/
+    ├── entrega-03-seguridad-bases-datos/
+    │   ├── README.md
+    │   ├── documento/
+    │   ├── evidencias/
+    │   ├── guion-video/
+    │   └── presentacion/
+    └── entrega-04-redes-y-propuesta-final/
+        ├── README.md
+        ├── documento/
+        ├── evidencias/
+        ├── guion-video/
+        └── presentacion/
+```
+
+### Acceso rápido a la Entrega 01
+
+- [Índice y estado de la entrega](entregas/entrega-01-fundamentos-y-riesgos/README.md)
+- [Informe final (Markdown)](entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.md) · [PDF](entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.pdf)
+- [Inventario y clasificación de activos](entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md) · [CSV](entregas/entrega-01-fundamentos-y-riesgos/evidencias/inventario-activos.csv)
+- [Controles y matriz de riesgos](entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md) · [CSV](entregas/entrega-01-fundamentos-y-riesgos/evidencias/matriz-riesgos.csv)
+- [Diagrama inicial del entorno](entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md)
+- [Presentación y guion](entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md) · [guion de exposición](entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md)
+- [Índice de las cuatro entregas](entregas/README.md)
 
 ## Ficha de la práctica
 
@@ -72,19 +133,20 @@ Desarrollar una práctica integral que permita caracterizar activos, amenazas y 
 - [x] Crear y clonar el repositorio base.
 - [x] Guardar y analizar el PDF oficial.
 - [x] Definir la organización real o ficticia.
-- [x] Completar la Entrega 01: secciones 1, 2 y 3.
+- [x] Desarrollar el informe, la presentación y las evidencias de la Entrega 01 (secciones 1, 2 y 3).
+- [ ] Revisar los archivos finales, grabar el video de 5 a 7 minutos y completar la entrega al docente.
 - [ ] Completar la Entrega 02: sección 4.
 - [ ] Completar la Entrega 03: sección 5.
 - [ ] Completar la Entrega 04: secciones 6 a 9.
-- [ ] Configurar Graphify y el grafo inicial.
+- [ ] Revisar el grafo inicial de Graphify.
 
 ## Formato incremental
 
 Cada entrega acumulará el trabajo anterior y tendrá:
 
-- `documento/`: informe de avance en formato UEA.
+- `documento/`: informe de avance o informe final en formato UEA.
 - `presentacion/`: diapositivas de apoyo.
 - `guion-video/`: guion cronometrado.
 - `evidencias/`: diagramas, matrices, scripts y capturas.
 
-No se deben crear escenarios técnicos ni seleccionar herramientas específicas hasta que la organización del caso de estudio esté definida.
+Las carpetas de las Entregas 02, 03 y 04 están preparadas, pero su contenido técnico aún está pendiente. Toda práctica futura debe limitarse a escenarios propios, simulados o expresamente autorizados.
