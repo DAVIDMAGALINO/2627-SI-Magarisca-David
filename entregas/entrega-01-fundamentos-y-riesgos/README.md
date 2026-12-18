@@ -9,7 +9,7 @@
 - [x] Informe adaptado al formato institucional y fuente Markdown.
 - [x] PDF de esta versión del informe exportado.
 - [ ] Revisar visualmente todas sus páginas.
-- [x] Presentación PowerPoint del equipo de 10 diapositivas; fuente Marp y PDF conservados como material complementario.
+- [x] Presentación PowerPoint del equipo de 10 diapositivas y PDF exportado de esa versión; fuente Marp conservada como material complementario.
 - [x] Guion de exposición sincronizado con las diapositivas.
 - [x] Inventario, diagrama conceptual, matriz 5 × 5 y registro de procedencia.
 - [ ] Grabar y subir el video de 5 a 7 minutos; pegar su enlace con permiso de visualización.
@@ -32,7 +32,7 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 ### Presentación y video
 
 - [Presentación PowerPoint del equipo (versión principal)](presentacion/PRESENTACION_ENTREGA_01.pptx)
-- [Presentación Marp en PDF (material complementario)](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
+- [Presentación del equipo en PDF, exportada del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
 - [Fuente Marp editable (material complementario)](presentacion/DIAPOSITIVAS_AVANCE_01.md)
 - [Guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md)
 - [Notas de preparación del video](guion-video/NOTAS_BASE_VIDEO.md)

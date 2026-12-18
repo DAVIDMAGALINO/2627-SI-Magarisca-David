@@ -1,6 +1,6 @@
 # Notas para personalizar y exponer la presentación
 
-La versión principal para exponer es [PRESENTACION_ENTREGA_01.pptx](PRESENTACION_ENTREGA_01.pptx), el PowerPoint proporcionado por el equipo, con 10 diapositivas. El archivo [DIAPOSITIVAS_AVANCE_01.md](DIAPOSITIVAS_AVANCE_01.md) y su PDF son material Marp complementario y pueden diferir en diseño. El contenido se relaciona con el [guion de exposición](../guion-video/GUION_EXPOSICION_AVANCE_01.md).
+La versión principal para exponer es [PRESENTACION_ENTREGA_01.pptx](PRESENTACION_ENTREGA_01.pptx), el PowerPoint proporcionado por el equipo, con 10 diapositivas. El [PDF](DIAPOSITIVAS_AVANCE_01.pdf) se exportó desde ese PowerPoint. El archivo [DIAPOSITIVAS_AVANCE_01.md](DIAPOSITIVAS_AVANCE_01.md) es una fuente Marp complementaria y puede diferir en diseño; no es el origen del PDF. El contenido se relaciona con el [guion de exposición](../guion-video/GUION_EXPOSICION_AVANCE_01.md).
 
 ## Antes de presentar
 
