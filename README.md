@@ -4,7 +4,7 @@ Repositorio base para desarrollar la **Guía de Prácticas #01** de la asignatur
 
 ## Estado del proyecto
 
-- **Fase actual:** Entrega 01 desarrollada; quedan pendientes la revisión final del material, la grabación del video y la entrega al docente.
+- **Fase actual:** Entrega 01 desarrollada y video de exposición grabado y enlazado; quedan pendientes la revisión final, validar el acceso y entregar al docente.
 - **Avance técnico:** El trabajo realizado hasta ahora es documental y conceptual. No se han ejecutado pruebas sobre sistemas.
 - **Organización del caso de estudio:** Clínica Integral Amazónica del Sur, organización ficticia.
 - **Modalidad:** Individual (1 integrante):
@@ -132,7 +132,8 @@ Desarrollar una práctica integral que permita caracterizar activos, amenazas y 
 - [x] Guardar y analizar el PDF oficial.
 - [x] Definir la organización real o ficticia.
 - [x] Desarrollar el informe, la presentación y las evidencias de la Entrega 01 (secciones 1, 2 y 3).
-- [ ] Revisar los archivos finales, grabar el video de 5 a 7 minutos y completar la entrega al docente.
+- [x] Grabar el video de exposición e incorporar su enlace en la entrega.
+- [ ] Revisar los archivos finales, confirmar que el docente pueda acceder al video y completar la entrega.
 - [ ] Completar la Entrega 02: sección 4.
 - [ ] Completar la Entrega 03: sección 5.
 - [ ] Completar la Entrega 04: secciones 6 a 9.

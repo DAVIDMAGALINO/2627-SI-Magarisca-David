@@ -22,7 +22,7 @@ El guion está sincronizado con 10 láminas y tiene una duración objetivo cerca
 
 ## Comprobación antes de entregar
 
-- [ ] El video dura entre 5:00 y 7:00.
+- [x] El estudiante confirma que el video dura entre 5:00 y 7:00.
 - [ ] Se ve con claridad la presentación y se escucha la narración.
 - [ ] Explica el caso, un riesgo prioritario y el tratamiento propuesto.
 - [ ] El enlace compartido reproduce para el docente.

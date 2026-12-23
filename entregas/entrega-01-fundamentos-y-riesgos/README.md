@@ -12,15 +12,16 @@
 - [x] Presentación PowerPoint individual de 10 diapositivas y PDF exportado de esa versión; fuente Marp conservada como material complementario.
 - [x] Guion de exposición sincronizado con las diapositivas.
 - [x] Inventario, diagrama conceptual, matriz 5 × 5 y registro de procedencia.
-- [x] Incorporar el enlace compartido de la grabación.
-- [ ] Verificar duración, contenido y permiso de visualización para el docente.
+- [x] Grabar el video de exposición e incorporar el enlace compartido.
+- [x] Confirmar que el video dura entre 5 y 7 minutos.
+- [ ] Verificar que el contenido cumpla lo solicitado y que el docente tenga permiso de visualización.
 - [ ] Revisar el PDF exportado y verificar el repositorio público antes de enviar.
 
 ## Video de exposición
 
 **Grabación compartida:** [Ver la grabación de la Entrega 01 en Microsoft Stream](<https://ueaeduec-my.sharepoint.com/:v:/r/personal/df_magariscal_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fdf_magariscal_uea_edu_ec%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20con%20MAGARISCA%20LINO%20DAVID%20FERNANDO-20261223_104036-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&share=cQpHuxIig2e-TqowrV1b5qdIEgUDiQk-8J1njVHLjGVPUk5oBw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>).
 
-El enlace fue proporcionado para la entrega; falta comprobar que la grabación dure entre 5 y 7 minutos, explique el caso, un riesgo prioritario y su tratamiento, y permita el acceso al docente. Prueba la reproducción desde una ventana privada. Consulta el [guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md) y las [notas de preparación](guion-video/NOTAS_BASE_VIDEO.md).
+Según confirmación del estudiante, la grabación dura entre 5 y 7 minutos. Falta comprobar que explique el caso, un riesgo prioritario y su tratamiento, y que permita el acceso al docente. Prueba la reproducción desde una ventana privada. Consulta el [guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md) y las [notas de preparación](guion-video/NOTAS_BASE_VIDEO.md).
 
 ## Índice de materiales
 
@@ -59,7 +60,7 @@ El enlace fue proporcionado para la entrega; falta comprobar que la grabación d
 | Matriz y priorización de riesgos | 3 | 12 riesgos, justificación P/I, tratamientos, plazos y mapa de calor 5 × 5. |
 | Informe y evidencias | 1 | Informe en PDF/Markdown adaptado al formato y evidencias relacionadas. **Revisar el PDF final antes de entregar.** |
 | Diapositivas y guion | 1 | Presentación PowerPoint individual de 10 diapositivas y guion cronometrado coherente. |
-| Video grabado | 1 | Enlace compartido; falta verificar duración, contenido y acceso para el docente. |
+| Video grabado | 1 | Duración de 5–7 minutos confirmada por el estudiante; falta verificar contenido y acceso para el docente. |
 | Repositorio y organización | 1 | Índice y archivos organizados. Verificar que el repositorio esté público y abra sin iniciar sesión. |
 
 ## Convención de procedencia
@@ -79,8 +80,9 @@ No se incluyen datos de pacientes, credenciales, direcciones IP reales ni diagra
 - [x] Exportar el informe adaptado a PDF.
 - [ ] Revisar cada página del informe y abrir el PDF de las diapositivas.
 - [ ] Confirmar que no haya diferencias en las cifras entre informe, presentación y guion.
-- [x] Añadir el enlace compartido de la grabación a esta sección y al informe.
-- [ ] Confirmar la duración y el contenido requerido del video.
+- [x] Grabar el video y añadir el enlace compartido a esta sección y al informe.
+- [x] Confirmar que la duración del video está entre 5 y 7 minutos.
+- [ ] Confirmar el contenido requerido del video.
 - [ ] Probar el enlace de video con acceso de visualización y desde una ventana privada.
 - [ ] Verificar que el repositorio sea público y que los archivos abran sin iniciar sesión.
 - [ ] Revisar que no se hayan incorporado datos personales, secretos ni configuraciones reales.
