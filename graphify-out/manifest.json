@@ -19,9 +19,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1798036589.2432227,
-    "seen": 1798037394.1124854,
-    "ast_hash": "78d0e362696d5efd45338c96ae56b6ee",
+    "mtime": 1798042060.6160612,
+    "seen": 1798042368.2571747,
+    "ast_hash": "77721feb90203be4739a17f67361a61e",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -55,15 +55,15 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.md": {
-    "mtime": 1798036589.213703,
-    "seen": 1798037394.1124878,
-    "ast_hash": "608b70176d8ebf85c5321d1d378e6b54",
+    "mtime": 1798042219.0526133,
+    "seen": 1798042368.257178,
+    "ast_hash": "7afe635a8295286001e75fe43e58d112",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/NOTAS_BASE_VIDEO.md": {
-    "mtime": 1797538178.227329,
-    "seen": 1797539479.7911627,
-    "ast_hash": "d6b157e40d24b08fb20a629e84dfef4f",
+    "mtime": 1798042060.6569898,
+    "seen": 1798042368.2571945,
+    "ast_hash": "e914be1cf269f3018c94f3f99614957d",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/NOTAS_BASE_PRESENTACION.md": {
@@ -103,9 +103,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md": {
-    "mtime": 1797538129.3387346,
-    "seen": 1797539479.7911608,
-    "ast_hash": "51b8ecc722b9493296b6cc95c6957258",
+    "mtime": 1798042060.6337018,
+    "seen": 1798042368.2571921,
+    "ast_hash": "fa05429e35b7c1427abdde56355e8d2f",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
@@ -139,9 +139,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_ENTREGA_01.pdf": {
-    "mtime": 1798037035.8148663,
-    "seen": 1798037394.1125183,
-    "ast_hash": "d1c841accc639c51fb05c52f43d4e56b",
+    "mtime": 1798042281.4142647,
+    "seen": 1798042368.2572217,
+    "ast_hash": "6c9e2e2574811a3f3ec161b185ec5551",
     "semantic_hash": ""
   }
 }
