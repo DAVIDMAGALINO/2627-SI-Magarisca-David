@@ -3,6 +3,10 @@
 **Duración objetivo:** 6 minutos · **Diapositivas:** 10  
 **Antes de grabar:** reemplaza los campos de la portada, practica con cronómetro y explica con tus propias palabras. La clínica y sus datos son ficticios.
 
+## Grabación vinculada
+
+[Ver la grabación de la Entrega 01 en Microsoft Stream](<https://ueaeduec-my.sharepoint.com/:v:/r/personal/df_magariscal_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fdf_magariscal_uea_edu_ec%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20con%20MAGARISCA%20LINO%20DAVID%20FERNANDO-20261223_104036-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&share=cQpHuxIig2e-TqowrV1b5qdIEgUDiQk-8J1njVHLjGVPUk5oBw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>).
+
 ## Diapositiva 1 · 0:00–0:25
 
 Buenos días. Presento el avance de la Entrega 01 de Seguridad Informática, correspondiente a fundamentos, entorno organizacional y gestión de riesgos. El caso utilizado es la Clínica Integral Amazónica del Sur, una organización ficticia creada para este ejercicio. El objetivo es mostrar cómo se identifican sus activos, qué riesgos podrían afectar la atención y qué medidas se recomiendan. No se realizaron pruebas sobre sistemas.
@@ -45,4 +49,4 @@ En conclusión, la seguridad depende de proteger los datos clínicos y las ident
 
 ---
 
-**Control antes de grabar:** confirma que dura entre 5 y 7 minutos, que la matriz se lee en pantalla y que el video explica el caso, un riesgo prioritario y su tratamiento. Después de subirlo a OneDrive o Teams, pega el enlace con permiso de visualización en el README de la entrega.
+**Control antes de entregar:** confirma que dura entre 5 y 7 minutos, que la matriz se lee en pantalla, que el video explica el caso, un riesgo prioritario y su tratamiento, y que el enlace permite el acceso al docente. El enlace está registrado en el [README de la entrega](../README.md#video-de-exposición).

@@ -12,14 +12,15 @@
 - [x] Presentación PowerPoint individual de 10 diapositivas y PDF exportado de esa versión; fuente Marp conservada como material complementario.
 - [x] Guion de exposición sincronizado con las diapositivas.
 - [x] Inventario, diagrama conceptual, matriz 5 × 5 y registro de procedencia.
-- [ ] Grabar y subir el video de 5 a 7 minutos; pegar su enlace con permiso de visualización.
+- [x] Incorporar el enlace compartido de la grabación.
+- [ ] Verificar duración, contenido y permiso de visualización para el docente.
 - [ ] Revisar el PDF exportado y verificar el repositorio público antes de enviar.
 
 ## Video de exposición
 
-**Enlace para el docente:** `PEGAR ENLACE DE ONEDRIVE O TEAMS DESPUÉS DE GRABAR`.
+**Grabación compartida:** [Ver la grabación de la Entrega 01 en Microsoft Stream](<https://ueaeduec-my.sharepoint.com/:v:/r/personal/df_magariscal_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fdf_magariscal_uea_edu_ec%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20con%20MAGARISCA%20LINO%20DAVID%20FERNANDO-20261223_104036-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&share=cQpHuxIig2e-TqowrV1b5qdIEgUDiQk-8J1njVHLjGVPUk5oBw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>).
 
-El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un riesgo prioritario y su tratamiento. Después de subirlo, configura acceso para el docente y prueba el enlace desde una ventana privada. Consulta el [guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md) y las [notas de preparación](guion-video/NOTAS_BASE_VIDEO.md).
+El enlace fue proporcionado para la entrega; falta comprobar que la grabación dure entre 5 y 7 minutos, explique el caso, un riesgo prioritario y su tratamiento, y permita el acceso al docente. Prueba la reproducción desde una ventana privada. Consulta el [guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md) y las [notas de preparación](guion-video/NOTAS_BASE_VIDEO.md).
 
 ## Índice de materiales
 
@@ -33,6 +34,7 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 - [Presentación PowerPoint individual (versión principal)](presentacion/PRESENTACION_ENTREGA_01.pptx)
 - [Presentación individual en PDF, exportada del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
 - [Fuente Marp editable sincronizada con el contenido del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.md)
+- [Grabación de exposición en Microsoft Stream](<https://ueaeduec-my.sharepoint.com/:v:/r/personal/df_magariscal_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fdf_magariscal_uea_edu_ec%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20con%20MAGARISCA%20LINO%20DAVID%20FERNANDO-20261223_104036-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&share=cQpHuxIig2e-TqowrV1b5qdIEgUDiQk-8J1njVHLjGVPUk5oBw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>)
 - [Guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md)
 - [Notas de preparación del video](guion-video/NOTAS_BASE_VIDEO.md)
 
@@ -57,7 +59,7 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 | Matriz y priorización de riesgos | 3 | 12 riesgos, justificación P/I, tratamientos, plazos y mapa de calor 5 × 5. |
 | Informe y evidencias | 1 | Informe en PDF/Markdown adaptado al formato y evidencias relacionadas. **Revisar el PDF final antes de entregar.** |
 | Diapositivas y guion | 1 | Presentación PowerPoint individual de 10 diapositivas y guion cronometrado coherente. |
-| Video grabado | 1 | **Pendiente:** grabar 5–7 minutos y añadir enlace accesible para el docente. |
+| Video grabado | 1 | Enlace compartido; falta verificar duración, contenido y acceso para el docente. |
 | Repositorio y organización | 1 | Índice y archivos organizados. Verificar que el repositorio esté público y abra sin iniciar sesión. |
 
 ## Convención de procedencia
@@ -77,7 +79,8 @@ No se incluyen datos de pacientes, credenciales, direcciones IP reales ni diagra
 - [x] Exportar el informe adaptado a PDF.
 - [ ] Revisar cada página del informe y abrir el PDF de las diapositivas.
 - [ ] Confirmar que no haya diferencias en las cifras entre informe, presentación y guion.
-- [ ] Grabar el video, confirmar su duración y añadir el enlace compartido en esta sección.
+- [x] Añadir el enlace compartido de la grabación a esta sección y al informe.
+- [ ] Confirmar la duración y el contenido requerido del video.
 - [ ] Probar el enlace de video con acceso de visualización y desde una ventana privada.
 - [ ] Verificar que el repositorio sea público y que los archivos abran sin iniciar sesión.
 - [ ] Revisar que no se hayan incorporado datos personales, secretos ni configuraciones reales.

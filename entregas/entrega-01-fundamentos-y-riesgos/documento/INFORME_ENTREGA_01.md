@@ -145,6 +145,8 @@ Universidad Estatal Amazónica. (2026). *Guía de Prácticas #01: Seguridad Info
 - [Controles, matriz 5 × 5 y mapa de calor](../evidencias/04_tablas_controles_y_matriz_riesgos.md)
 - [Inventario de activos en CSV](../evidencias/inventario-activos.csv)
 - [Matriz de riesgos en CSV](../evidencias/matriz-riesgos.csv)
+- [Grabacion de exposicion de la Entrega 01 en Microsoft Stream](<https://ueaeduec-my.sharepoint.com/:v:/r/personal/df_magariscal_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fdf_magariscal_uea_edu_ec%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20con%20MAGARISCA%20LINO%20DAVID%20FERNANDO-20261223_104036-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&share=cQpHuxIig2e-TqowrV1b5qdIEgUDiQk-8J1njVHLjGVPUk5oBw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>)
+- [Guion de exposición asociado](../guion-video/GUION_EXPOSICION_AVANCE_01.md)
 
 ---
 
