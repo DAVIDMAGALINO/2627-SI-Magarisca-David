@@ -35,7 +35,7 @@ style: |
 
 **Clínica Integral Amazónica del Sur · Caso académico ficticio**
 
-<small><strong>Integrantes:</strong> Chango Alarcón David Hipólito · Castro Moreira Katherine Valeria · Magarisca Lino David Fernando<br>
+<small><strong>Integrante:</strong> David Fernando Magarisca Lino<br>
 <strong>Fecha:</strong> 20 de diciembre de 2026</small>
 
 ---

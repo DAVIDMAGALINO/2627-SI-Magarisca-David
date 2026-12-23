@@ -7,7 +7,7 @@
 | **Universidad** | Universidad Estatal Amazónica |
 | **Unidad de Organización Curricular** | Profesional |
 | **Campo de Estudio** | Profesionalizante |
-| **Nombre de los estudiantes** | Chango Alarcón David Hipólito; Castro Moreira Katherine Valeria; Magarisca Lino David Fernando |
+| **Nombre del estudiante** | David Fernando Magarisca Lino |
 | **Asignatura** | Seguridad Informática (`UEA-L-UFPTI-015`) |
 | **Calificación** | ____________________ |
 | **Fecha del informe** | 20 de diciembre de 2026 |

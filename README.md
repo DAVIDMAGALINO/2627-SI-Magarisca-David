@@ -7,10 +7,8 @@ Repositorio base para desarrollar la **Guía de Prácticas #01** de la asignatur
 - **Fase actual:** Entrega 01 desarrollada; quedan pendientes la revisión final del material, la grabación del video y la entrega al docente.
 - **Avance técnico:** El trabajo realizado hasta ahora es documental y conceptual. No se han ejecutado pruebas sobre sistemas.
 - **Organización del caso de estudio:** Clínica Integral Amazónica del Sur, organización ficticia.
-- **Modalidad:** Grupal (3 integrantes):
-  - Chango Alarcón David Hipólito.
-  - Castro Moreira Katherine Valeria.
-  - Magarisca Lino David Fernando.
+- **Modalidad:** Individual (1 integrante):
+  - David Fernando Magarisca Lino.
 - **Guía oficial:** [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](guia/Guia_Practicas_01_Seguridad_Informatica.pdf).
 - **Documento de configuración:** [`guia/INSTRUCCIONES_BASE_ESTUDIANTES.md`](guia/INSTRUCCIONES_BASE_ESTUDIANTES.md).
 - **Guía paso a paso:** [`guia/GUIA_PASO_A_PASO_ENTREGA_01.md`](guia/GUIA_PASO_A_PASO_ENTREGA_01.md).

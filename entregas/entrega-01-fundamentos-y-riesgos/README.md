@@ -9,7 +9,7 @@
 - [x] Informe adaptado al formato institucional y fuente Markdown.
 - [x] PDF de esta versión del informe exportado.
 - [ ] Revisar visualmente todas sus páginas.
-- [x] Presentación PowerPoint del equipo de 10 diapositivas y PDF exportado de esa versión; fuente Marp conservada como material complementario.
+- [x] Presentación PowerPoint individual de 10 diapositivas y PDF exportado de esa versión; fuente Marp conservada como material complementario.
 - [x] Guion de exposición sincronizado con las diapositivas.
 - [x] Inventario, diagrama conceptual, matriz 5 × 5 y registro de procedencia.
 - [ ] Grabar y subir el video de 5 a 7 minutos; pegar su enlace con permiso de visualización.
@@ -30,8 +30,8 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 
 ### Presentación y video
 
-- [Presentación PowerPoint del equipo (versión principal)](presentacion/PRESENTACION_ENTREGA_01.pptx)
-- [Presentación del equipo en PDF, exportada del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
+- [Presentación PowerPoint individual (versión principal)](presentacion/PRESENTACION_ENTREGA_01.pptx)
+- [Presentación individual en PDF, exportada del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pdf)
 - [Fuente Marp editable sincronizada con el contenido del PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.md)
 - [Guion cronometrado](guion-video/GUION_EXPOSICION_AVANCE_01.md)
 - [Notas de preparación del video](guion-video/NOTAS_BASE_VIDEO.md)
@@ -56,7 +56,7 @@ El video no está grabado. Debe durar entre 5 y 7 minutos, explicar el caso, un 
 | Fundamentos, estándares y controles | 1 | Resultados del informe y evidencias §1–2. La relación CIS está documentada sin afirmar IG1 no verificado. |
 | Matriz y priorización de riesgos | 3 | 12 riesgos, justificación P/I, tratamientos, plazos y mapa de calor 5 × 5. |
 | Informe y evidencias | 1 | Informe en PDF/Markdown adaptado al formato y evidencias relacionadas. **Revisar el PDF final antes de entregar.** |
-| Diapositivas y guion | 1 | Presentación PowerPoint del equipo de 10 diapositivas y guion cronometrado coherente. |
+| Diapositivas y guion | 1 | Presentación PowerPoint individual de 10 diapositivas y guion cronometrado coherente. |
 | Video grabado | 1 | **Pendiente:** grabar 5–7 minutos y añadir enlace accesible para el docente. |
 | Repositorio y organización | 1 | Índice y archivos organizados. Verificar que el repositorio esté público y abra sin iniciar sesión. |
 
@@ -73,7 +73,7 @@ No se incluyen datos de pacientes, credenciales, direcciones IP reales ni diagra
 
 ## Lista final antes de entregar
 
-- [x] Incorporar los nombres del equipo y la fecha indicados en el formato institucional.
+- [x] Incorporar el nombre del estudiante y la fecha indicados en el formato institucional.
 - [x] Exportar el informe adaptado a PDF.
 - [ ] Revisar cada página del informe y abrir el PDF de las diapositivas.
 - [ ] Confirmar que no haya diferencias en las cifras entre informe, presentación y guion.
